@@ -49,9 +49,12 @@ struct ContentView: View {
                 }
                 .tag(2)
         }
+        #if os(iOS)
         .foldTabBar(items: FoldTabs.items, selected: selectedTab) { selectedTab = $0 }
+        #endif
         .foldReviewTabRedirect(selectedTab: $selectedTab)
         .environment(foldPick)
+        .onChange(of: router.wantsFind) { _, wants in if wants { selectedTab = 1 } }
         .onChange(of: books) { foldPick.forget(missingFrom: books, quotes) }
         .onChange(of: quotes) { foldPick.forget(missingFrom: books, quotes) }
         .sheet(item: $screenshotScanBook) { book in
@@ -144,7 +147,7 @@ private struct CelebrationsUnlessScreenshot: ViewModifier {
 /// 펼친 듀오 · 넓은 아이패드에서는 왼쪽 판에 달지 않는다 — 오른쪽 판의 오늘의 문장에 하나만.
 struct SettingsToolbarItem: ToolbarContent {
     var body: some ToolbarContent {
-        ToolbarItem(placement: .topBarTrailing) {
+        ToolbarItem(placement: .barTrailing) {
             Button {
                 BookmarkShotRouter.shared.showsSupport = true
             } label: {

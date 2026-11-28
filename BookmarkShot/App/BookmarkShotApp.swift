@@ -74,5 +74,16 @@ struct BookmarkShotApp: App {
                 }
         }
         .modelContainer(container)
+        #if os(macOS)
+        // 맥: 왼쪽 서재 · 문장, 오른쪽 읽는 칸이 넉넉히 서는 크기로 연다
+        .defaultSize(width: 1100, height: 760)
+        #endif
+        .commands {
+            // 서재 전체(문장 · 메모 · 책 제목 · 모음)를 찾는다 — 맥과 키보드를 붙인 아이패드
+            CommandGroup(after: .textEditing) {
+                Button("문장 찾기") { BookmarkShotRouter.shared.wantsFind = true }
+                    .keyboardShortcut("f")
+            }
+        }
     }
 }

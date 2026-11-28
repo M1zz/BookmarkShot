@@ -7,7 +7,6 @@
 //  모든 좌표는 "정규화(0~1) + 좌상단 원점" 기준으로 변환해 SwiftUI에서 바로 쓰기 좋게 만든다.
 //
 
-import UIKit
 import Vision
 
 /// 단어 하나 (공백 기준 토큰)와 그 위치
@@ -48,9 +47,9 @@ enum OCRService {
     // MARK: - 텍스트 인식
 
     /// 이미지에서 텍스트를 줄 + 단어 단위로 인식
-    static func recognizeText(in image: UIImage) async throws -> OCRResult {
+    static func recognizeText(in image: PlatformImage) async throws -> OCRResult {
         guard let cgImage = image.cgImage else { throw OCRError.invalidImage }
-        let orientation = cgOrientation(from: image.imageOrientation)
+        let orientation = image.cgOrientation
 
         return try await withCheckedThrowingContinuation { continuation in
             DispatchQueue.global(qos: .userInitiated).async {
@@ -156,9 +155,9 @@ enum OCRService {
     // MARK: - 바코드 (ISBN)
 
     /// 뒤표지 바코드에서 ISBN(EAN-13, 978/979 시작) 추출
-    static func detectISBN(in image: UIImage) async -> String? {
+    static func detectISBN(in image: PlatformImage) async -> String? {
         guard let cgImage = image.cgImage else { return nil }
-        let orientation = cgOrientation(from: image.imageOrientation)
+        let orientation = image.cgOrientation
 
         return await withCheckedContinuation { continuation in
             DispatchQueue.global(qos: .userInitiated).async {
@@ -187,19 +186,5 @@ enum OCRService {
                y: 1 - rect.origin.y - rect.height,
                width: rect.width,
                height: rect.height)
-    }
-
-    private static func cgOrientation(from uiOrientation: UIImage.Orientation) -> CGImagePropertyOrientation {
-        switch uiOrientation {
-        case .up: return .up
-        case .down: return .down
-        case .left: return .left
-        case .right: return .right
-        case .upMirrored: return .upMirrored
-        case .downMirrored: return .downMirrored
-        case .leftMirrored: return .leftMirrored
-        case .rightMirrored: return .rightMirrored
-        @unknown default: return .up
-        }
     }
 }

@@ -43,7 +43,7 @@ struct BookmarkShotSupportView: View {
             }
             .navigationTitle("설정")
             #if os(iOS)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .manageSubscriptionsSheet(isPresented: $showsManageSubscription)
             #endif
             .paywall(for: $paywallFeature)

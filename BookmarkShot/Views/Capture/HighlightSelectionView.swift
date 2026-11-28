@@ -10,7 +10,7 @@
 import SwiftUI
 
 struct HighlightSelectionView: View {
-    let image: UIImage
+    let image: PlatformImage
     let ocr: OCRResult
     /// 처음부터 골라 둘 문장 (스크린샷 데모용). 인식된 글에서 이 문장에 해당하는 단어들을 고른다.
     var preselectedText: String? = nil
@@ -40,7 +40,7 @@ struct HighlightSelectionView: View {
                 let center = CGPoint(x: geo.size.width / 2, y: geo.size.height / 2)
 
                 ZStack {
-                    Image(uiImage: image)
+                    Image(platformImage: image)
                         .resizable()
                         .scaledToFit()
                         .frame(width: geo.size.width, height: geo.size.height)

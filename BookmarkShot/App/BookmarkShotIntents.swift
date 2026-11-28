@@ -27,6 +27,8 @@ final class BookmarkShotRouter {
     var scanBookID: PersistentIdentifier?
     /// 설정(지원) 시트. 탭마다 툴바의 톱니가 켠다.
     var showsSupport = false
+    /// ⌘F: 문장 탭으로 가서 검색 칸에 바로 쓴다. 문장 탭이 받아 끈다.
+    var wantsFind = false
 }
 
 extension PersistentIdentifier {

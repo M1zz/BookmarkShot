@@ -8,7 +8,7 @@
 
 import SwiftUI
 
-/// 공유용 문장 카드. ImageRenderer로 UIImage로 굽는다.
+/// 공유용 문장 카드. ImageRenderer로 PlatformImage로 굽는다.
 struct QuoteShareCard: View {
     let text: String
     let bookTitle: String
@@ -74,12 +74,12 @@ struct QuoteShareCard: View {
 }
 
 enum QuoteShareRenderer {
-    /// 카드를 고해상도 PNG UIImage로 렌더링. 실패 시 nil.
+    /// 카드를 고해상도 PNG PlatformImage로 렌더링. 실패 시 nil.
     @MainActor
     static func image(text: String,
                       bookTitle: String,
                       author: String,
-                      pageLabel: String?) -> UIImage? {
+                      pageLabel: String?) -> PlatformImage? {
         let card = QuoteShareCard(text: text,
                                   bookTitle: bookTitle,
                                   author: author,
@@ -87,6 +87,6 @@ enum QuoteShareRenderer {
         // 화면 밖에서 굽는 그림이라 앱 언어의 방향을 직접 건넨다 (아랍어면 오른쪽부터)
         let renderer = ImageRenderer(content: card.environment(\.layoutDirection, .app))
         renderer.scale = 3
-        return renderer.uiImage
+        return renderer.platformImage
     }
 }

@@ -8,7 +8,6 @@
 //  배경(책상/손/그림자)을 걷어내고 페이지를 반듯하게 펴준다.
 //
 
-import UIKit
 import Vision
 import CoreImage
 import CoreImage.CIFilterBuiltins
@@ -35,9 +34,9 @@ enum DocumentFlattener {
     // MARK: - 네 모서리 자동 추정
 
     /// 사진에서 페이지 영역을 찾아 네 모서리를 추정한다. 못 찾으면 nil.
-    static func detectCorners(_ image: UIImage) async -> QuadCorners? {
+    static func detectCorners(_ image: PlatformImage) async -> QuadCorners? {
         guard let cgImage = image.cgImage else { return nil }
-        let orientation = cgOrientation(from: image.imageOrientation)
+        let orientation = image.cgOrientation
 
         return await withCheckedContinuation { continuation in
             DispatchQueue.global(qos: .userInitiated).async {
@@ -70,9 +69,9 @@ enum DocumentFlattener {
     // MARK: - 원근 보정
 
     /// 네 모서리(정규화·좌상단 원점)로 원근 보정 + 크롭한 이미지를 만든다.
-    static func flatten(_ image: UIImage, corners: QuadCorners) async -> UIImage {
+    static func flatten(_ image: PlatformImage, corners: QuadCorners) async -> PlatformImage {
         guard let cgImage = image.cgImage else { return image }
-        let orientation = cgOrientation(from: image.imageOrientation)
+        let orientation = image.cgOrientation
 
         return await withCheckedContinuation { continuation in
             DispatchQueue.global(qos: .userInitiated).async {
@@ -103,22 +102,8 @@ enum DocumentFlattener {
                     continuation.resume(returning: image)
                     return
                 }
-                continuation.resume(returning: UIImage(cgImage: result))
+                continuation.resume(returning: PlatformImage(cgImage: result))
             }
-        }
-    }
-
-    private static func cgOrientation(from uiOrientation: UIImage.Orientation) -> CGImagePropertyOrientation {
-        switch uiOrientation {
-        case .up: return .up
-        case .down: return .down
-        case .left: return .left
-        case .right: return .right
-        case .upMirrored: return .upMirrored
-        case .downMirrored: return .downMirrored
-        case .leftMirrored: return .leftMirrored
-        case .rightMirrored: return .rightMirrored
-        @unknown default: return .up
         }
     }
 }

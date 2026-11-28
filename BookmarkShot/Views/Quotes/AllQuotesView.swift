@@ -73,6 +73,7 @@ struct AllQuotesView: View {
             .navigationTitle("문장")
             .onChange(of: allTags) { if let tag, !allTags.contains(tag) { self.tag = nil } }
             .searchable(text: $searchText, prompt: "문장, 메모, 책 제목 검색")
+            .modifier(FindShortcutFocus())
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Button {
@@ -95,5 +96,32 @@ struct AllQuotesView: View {
             tag = tag == picked ? nil : picked
         }
         .listRowSeparator(.hidden)
+    }
+}
+
+/// ⌘F 를 누르면 검색 칸에 바로 쓴다 (→ BookmarkShotRouter.wantsFind).
+/// 탭을 옮기며 이 화면이 막 뜬 때도 받도록, 값이 아니라 '바라는 중' 을 보고 받은 뒤 끈다.
+private struct FindShortcutFocus: ViewModifier {
+    @Bindable private var router = BookmarkShotRouter.shared
+    @FocusState private var focused: Bool
+
+    func body(content: Content) -> some View {
+        searchFocusable(content)
+            .task(id: router.wantsFind) {
+                guard router.wantsFind else { return }
+                try? await Task.sleep(for: .milliseconds(150))
+                focused = true
+                router.wantsFind = false
+            }
+    }
+
+    /// 검색 칸에 초점을 주는 길은 iOS 18 · macOS 15 부터다. 그 전에는 문장 탭으로 옮기기만 한다.
+    @ViewBuilder
+    private func searchFocusable(_ content: Content) -> some View {
+        if #available(iOS 18, macOS 15, *) {
+            content.searchFocused($focused)
+        } else {
+            content
+        }
     }
 }

@@ -9,7 +9,7 @@
 import SwiftUI
 
 struct RegionSelectionView: View {
-    let image: UIImage
+    let image: PlatformImage
     @Binding var corners: QuadCorners
 
     private let handleSize: CGFloat = 26
@@ -19,7 +19,7 @@ struct RegionSelectionView: View {
             let fitted = fittedRect(for: image.size, in: geo.size)
 
             ZStack {
-                Image(uiImage: image)
+                Image(platformImage: image)
                     .resizable()
                     .scaledToFit()
                     .frame(width: geo.size.width, height: geo.size.height)

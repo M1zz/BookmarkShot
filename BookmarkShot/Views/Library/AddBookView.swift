@@ -14,7 +14,7 @@ struct AddBookView: View {
     @Environment(\.modelContext) private var modelContext
 
     @State private var pickerSource: ImagePicker.Source?
-    @State private var coverImage: UIImage?
+    @State private var coverImage: PlatformImage?
     @State private var isAnalyzing = false
     @State private var title = ""
     @State private var author = ""
@@ -31,7 +31,7 @@ struct AddBookView: View {
                 Section {
                     VStack(spacing: 12) {
                         if let coverImage {
-                            Image(uiImage: coverImage)
+                            Image(platformImage: coverImage)
                                 .resizable()
                                 .scaledToFit()
                                 .frame(maxHeight: 220)
@@ -39,7 +39,7 @@ struct AddBookView: View {
                                 .shadow(radius: 3)
                         } else {
                             RoundedRectangle(cornerRadius: 10)
-                                .fill(Color(.secondarySystemBackground))
+                                .fill(Color.secondaryBackground)
                                 .frame(height: 160)
                                 .overlay {
                                     VStack(spacing: 8) {
@@ -84,11 +84,11 @@ struct AddBookView: View {
                     }
                     TextField("저자", text: $author)
                     TextField("ISBN (선택)", text: $isbn)
-                        .keyboardType(.numberPad)
+                        .numberPadKeyboard()
                 }
             }
             .navigationTitle("책 추가")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { dismiss() } label: { Label("취소", systemImage: "xmark") }
@@ -119,7 +119,7 @@ struct AddBookView: View {
 
     // MARK: - Actions
 
-    private func analyzeCover(_ image: UIImage) async {
+    private func analyzeCover(_ image: PlatformImage) async {
         isAnalyzing = true
         defer { isAnalyzing = false }
 

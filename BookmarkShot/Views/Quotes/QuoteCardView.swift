@@ -43,6 +43,8 @@ struct QuoteCardView: View {
             .foregroundStyle(.secondary)
         }
         .padding(.vertical, 4)
+        // 줄을 끌어 글쓰기 앱 · 노트에 놓으면 "문장 — 책 이름" 글로 들어간다
+        .draggable(quote.citation)
         .accessibilityElement(children: .combine)
     }
 }

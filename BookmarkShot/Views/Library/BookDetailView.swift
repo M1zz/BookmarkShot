@@ -81,9 +81,9 @@ struct BookDetailView: View {
                 Text("스크랩한 문장")
             }
         }
-        .listStyle(.insetGrouped)
+        .groupedListStyle()
         .navigationTitle(book.title)
-        .navigationBarTitleDisplayMode(.inline)
+        .inlineNavigationTitle()
         .toolbar {
             ToolbarItem(placement: .destructiveAction) {
                 Button(role: .destructive) {

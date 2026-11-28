@@ -41,9 +41,14 @@ extension EnvironmentValues {
     @Entry var picksIntoPane = false
 }
 
-/// 넓은 아이패드인가. 아이패드도 Slide Over · 좁은 분할에서는 폰처럼 밀어 넣는다.
+/// 넓은 아이패드 · 맥인가. 아이패드도 Slide Over · 좁은 분할에서는 폰처럼 밀어 넣는다.
+/// 맥은 늘 두 칸이다 — 왼쪽에서 고르고 오른쪽에서 읽는다.
 private func isWidePad(_ sizeClass: UserInterfaceSizeClass?) -> Bool {
+    #if os(macOS)
+    true
+    #else
     UIDevice.current.userInterfaceIdiom == .pad && sizeClass == .regular
+    #endif
 }
 
 // MARK: - 탭
@@ -78,7 +83,9 @@ struct FoldTab<Choose: View, Result: View>: View {
                     // 오른쪽 판 안에서는 접히지 않은 화면처럼 선다.
                     .environment(\.foldLayout, .single)
             }
+            #if os(iOS)
             .foldTabBarRoom()
+            #endif
         }
     }
 }
@@ -130,6 +137,7 @@ private struct FoldCloseItem: ToolbarContent {
     }
 }
 
+#if os(iOS)
 enum FoldTabs {
     /// 펼쳤을 때 고르는 쪽 판 바닥에 서는 칸. 오늘의 문장(2)은 오른쪽 판에 있으므로 빠진다.
     static var items: [FoldTabBar<Int>.Item] {
@@ -139,6 +147,7 @@ enum FoldTabs {
         ]
     }
 }
+#endif
 
 // MARK: - 고르는 쪽 칸
 

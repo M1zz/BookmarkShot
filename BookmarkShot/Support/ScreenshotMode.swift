@@ -69,9 +69,9 @@ enum ScreenshotMode {
     static var opensScanPage: Bool { scene == .region || scene == .highlight }
 
     /// 찍은 페이지 사진 (seed.json 옆의 page_photo.png)
-    static var pagePhoto: UIImage? {
+    static var pagePhoto: PlatformImage? {
         guard let dir = seedURL?.deletingLastPathComponent() else { return nil }
-        return UIImage(contentsOfFile: dir.appendingPathComponent("page_photo.png").path)
+        return PlatformImage(contentsOfFile: dir.appendingPathComponent("page_photo.png").path)
     }
 
     static var highlightText: String? { seed?.page?.highlight }
@@ -111,12 +111,16 @@ enum ScreenshotMode {
     /// 데모 책에 표지를 그려 넣는다. ⚠️ 앱 init 에서 그리면 UIKit 이 일찍 깨어나 앱 강조색(AccentColor)이
     /// 파란 기본색으로 바뀐다 — 화면이 뜬 뒤(ContentView.task)에 부른다.
     static func paintCovers(_ books: [Book]) {
+        #if canImport(UIKit)
         guard let seed else { return }
         for (index, item) in seed.books.enumerated() {
             guard let book = books.first(where: { $0.title == item.title }), book.coverImageData == nil else { continue }
             book.coverImageData = coverImage(title: item.title, author: item.author, style: index).pngData()
         }
+        #endif
     }
+
+    #if canImport(UIKit)
 
     /// 데모용 표지: 단색 바탕에 명조 제목 · 저자, 모서리에 둥근 무늬 (실제 표지 사진 대신)
     static func coverImage(title: String, author: String, style: Int) -> UIImage {
@@ -154,4 +158,5 @@ enum ScreenshotMode {
                                       attributes: [.font: UIFont(descriptor: serif, size: 40), .foregroundColor: ink.withAlphaComponent(0.8)], context: nil)
         }
     }
+    #endif
 }

@@ -50,6 +50,9 @@ extension BookmarkShotSpec {
         .init(id: "export.markdown", status: .building,
               title: NSLocalizedString("마크다운으로 내보내기", comment: "Roadmap item: export.markdown"),
               detail: NSLocalizedString("모은 문장을 노션과 옵시디언에 바로 붙는 파일로 꺼내요.", comment: "Roadmap item detail: export.markdown")),
+        .init(id: "platform.mac", status: .building,
+              title: NSLocalizedString("맥에서도 밑줄", comment: "Roadmap item: platform.mac"),
+              detail: NSLocalizedString("책상에서 모은 문장과 책을 ⌘F로 찾고, 문장을 글쓰기 앱으로 끌어다 놓아요. 아이폰에서 그은 문장이 iCloud로 그대로 와요.", comment: "Roadmap item detail: platform.mac")),
         // MARK: 다음에 만들어요
         .init(id: "a11y.keyboard", status: .planned,
               title: NSLocalizedString("키보드로 조작하기", comment: "Roadmap item: a11y.keyboard"),

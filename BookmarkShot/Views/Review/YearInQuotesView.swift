@@ -16,7 +16,7 @@ struct YearInQuotesView: View {
     @State private var year = Calendar.current.component(.year, from: .now)
     /// 올해의 문장으로 고른 것. 처음엔 즐겨찾기 중 가장 최근, 없으면 가장 최근 문장.
     @State private var chosen: Quote?
-    @State private var cardImage: UIImage?
+    @State private var cardImage: PlatformImage?
 
     private var quotes: [Quote] {
         allQuotes.filter { Calendar.current.component(.year, from: $0.createdAt) == year }
@@ -41,13 +41,13 @@ struct YearInQuotesView: View {
                 } else {
                     Section {
                         if let cardImage {
-                            Image(uiImage: cardImage)
+                            Image(platformImage: cardImage)
                                 .resizable()
                                 .scaledToFit()
                                 .clipShape(RoundedRectangle(cornerRadius: Theme.corner))
                                 .accessibilityLabel(Text(stats.summary(chosen: chosen)))
-                            ShareLink(item: Image(uiImage: cardImage),
-                                      preview: SharePreview(String(localized: "올해의 문장"), image: Image(uiImage: cardImage))) {
+                            ShareLink(item: Image(platformImage: cardImage),
+                                      preview: SharePreview(String(localized: "올해의 문장"), image: Image(platformImage: cardImage))) {
                                 Label("회고 카드 공유", systemImage: "square.and.arrow.up")
                             }
                         }
@@ -77,7 +77,7 @@ struct YearInQuotesView: View {
                 }
             }
             .navigationTitle(String(localized: "\(year.formatted(.number.grouping(.never))) 나의 문장"))
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { dismiss() } label: { Label("닫기", systemImage: "xmark") }
@@ -185,11 +185,11 @@ struct YearCard: View {
 
 enum YearCardRenderer {
     @MainActor
-    static func image(stats: YearStats, chosen: Quote?) -> UIImage? {
+    static func image(stats: YearStats, chosen: Quote?) -> PlatformImage? {
         // 화면 밖에서 굽는 그림이라 앱 언어의 방향을 직접 건넨다 (아랍어면 오른쪽부터)
         let renderer = ImageRenderer(content: YearCard(stats: stats, chosen: chosen)
             .environment(\.layoutDirection, .app))
         renderer.scale = 3
-        return renderer.uiImage
+        return renderer.platformImage
     }
 }

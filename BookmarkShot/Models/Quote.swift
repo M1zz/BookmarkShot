@@ -34,6 +34,12 @@ final class Quote {
         self.createdAt = Date()
     }
 
+    /// 글쓰기 앱 · 노트로 끌어다 놓을 때의 글: "문장 — 책 이름"
+    var citation: String {
+        guard let title = book?.title, !title.isEmpty else { return text }
+        return "\(text) — \(title)"
+    }
+
     /// "p.123" 형태 표기 (언어마다 쪽 표기가 다르다: S. 123, с. 123, 第123页 …)
     var pageLabel: String? {
         guard let pageNumber else { return nil }

@@ -20,7 +20,7 @@ struct DailyReviewView: View {
     @State private var showsYear = false
     /// 스크린샷 데모(DEBUG)에서 정해 둔 문장
     @State private var screenshotQuote: Quote?
-    @State private var shareImage: UIImage?
+    @State private var shareImage: PlatformImage?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
@@ -56,7 +56,7 @@ struct DailyReviewView: View {
             .navigationTitle("오늘의 문장")
             .toolbar {
                 if !allTags.isEmpty {
-                    ToolbarItem(placement: .topBarLeading) {
+                    ToolbarItem(placement: .barLeading) {
                         Menu {
                             Picker("모음", selection: $tag) {
                                 Text("모든 문장").tag(String?.none)
@@ -67,7 +67,7 @@ struct DailyReviewView: View {
                         }
                     }
                 }
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .barTrailing) {
                     Button { showsYear = true } label: {
                         Label(String(localized: "올해의 문장"), systemImage: "calendar")
                     }
@@ -136,7 +136,7 @@ struct DailyReviewView: View {
                 .frame(maxWidth: .infinity)
                 .background(
                     RoundedRectangle(cornerRadius: 20)
-                        .fill(Color(.secondarySystemBackground))
+                        .fill(Color.secondaryBackground)
                 )
                 .padding(.horizontal)
 
@@ -151,8 +151,8 @@ struct DailyReviewView: View {
                     .buttonStyle(.brandSecondary)
 
                     if let shareImage {
-                        ShareLink(item: Image(uiImage: shareImage),
-                                  preview: SharePreview("문장 카드", image: Image(uiImage: shareImage))) {
+                        ShareLink(item: Image(platformImage: shareImage),
+                                  preview: SharePreview("문장 카드", image: Image(platformImage: shareImage))) {
                             Label("이미지로 공유", systemImage: "square.and.arrow.up")
                         }
                         .buttonStyle(.brandPrimary)
@@ -194,7 +194,7 @@ struct DailyReviewView: View {
                     .padding()
                     .background(
                         RoundedRectangle(cornerRadius: 12)
-                            .fill(Color(.secondarySystemBackground))
+                            .fill(Color.secondaryBackground)
                     )
                     .padding(.horizontal)
                 }

@@ -14,7 +14,7 @@ struct QuoteDetailView: View {
     @Environment(\.dismiss) private var dismiss
 
     @State private var showOriginalImage = false
-    @State private var shareImage: UIImage?
+    @State private var shareImage: PlatformImage?
 
     private var pageBinding: Binding<String> {
         Binding(
@@ -38,7 +38,7 @@ struct QuoteDetailView: View {
                     Text("페이지")
                     Spacer()
                     TextField("없음", text: pageBinding)
-                        .keyboardType(.numberPad)
+                        .numberPadKeyboard()
                         .multilineTextAlignment(.trailing)
                         .frame(width: 80)
                 }
@@ -84,8 +84,8 @@ struct QuoteDetailView: View {
             Section {
                 SpeakButton(text: quote.text)
                 if let shareImage {
-                    ShareLink(item: Image(uiImage: shareImage),
-                              preview: SharePreview("문장 카드", image: Image(uiImage: shareImage))) {
+                    ShareLink(item: Image(platformImage: shareImage),
+                              preview: SharePreview("문장 카드", image: Image(platformImage: shareImage))) {
                         Label("이미지로 공유", systemImage: "photo.badge.arrow.down")
                     }
                 }
@@ -102,17 +102,17 @@ struct QuoteDetailView: View {
             }
         }
         .navigationTitle("스크랩")
-        .navigationBarTitleDisplayMode(.inline)
+        .inlineNavigationTitle()
         .sheet(isPresented: $showOriginalImage) {
-            if let data = quote.pageImageData, let image = UIImage(data: data) {
+            if let data = quote.pageImageData, let image = PlatformImage(data: data) {
                 NavigationStack {
                     ScrollView([.horizontal, .vertical]) {
-                        Image(uiImage: image)
+                        Image(platformImage: image)
                             .resizable()
                             .scaledToFit()
                     }
                     .navigationTitle("원본 사진")
-                    .navigationBarTitleDisplayMode(.inline)
+                    .inlineNavigationTitle()
                     .toolbar {
                         ToolbarItem(placement: .cancellationAction) {
                             Button { showOriginalImage = false } label: { Label("닫기", systemImage: "xmark") }

@@ -49,7 +49,7 @@ struct PaywallView: View {
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
             }
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("나중에") { dismiss() }
@@ -274,7 +274,7 @@ struct PaywallView: View {
             .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background {
-                shape.fill(Color(.secondarySystemBackground))
+                shape.fill(Color.secondaryBackground)
                 shape.strokeBorder(highlighted ? Color.accentColor : .clear, lineWidth: 2)
             }
     }
@@ -431,7 +431,7 @@ struct PlanTermPicker: View {
                 .padding(.vertical, 8)
                 .background(
                     RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
-                        .fill(selected ? Color.accentColor.opacity(0.12) : Color(.tertiarySystemBackground))
+                        .fill(selected ? Color.accentColor.opacity(0.12) : Color.tertiaryBackground)
                 )
                 .overlay(
                     RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
@@ -517,7 +517,7 @@ struct PlanComparisonTable: View {
             }
         }
         .padding(16)
-        .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: Theme.cornerLarge, style: .continuous))
+        .background(Color.secondaryBackground, in: RoundedRectangle(cornerRadius: Theme.cornerLarge, style: .continuous))
     }
 
     private var tierTitles: [String] { BookmarkShotTier.allCases.map(\.title) }

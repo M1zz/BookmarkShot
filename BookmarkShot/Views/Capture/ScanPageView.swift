@@ -32,9 +32,9 @@ struct ScanPageView: View {
 
     @State private var step: Step = .pickPhoto
     @State private var pickerSource: ImagePicker.Source?
-    @State private var rawImage: UIImage?
+    @State private var rawImage: PlatformImage?
     @State private var corners: QuadCorners = .defaultInset
-    @State private var pageImage: UIImage?
+    @State private var pageImage: PlatformImage?
     @State private var ocrResult: OCRResult?
     @State private var extractedText: String = ""
     @State private var pageNumberText: String = ""
@@ -45,7 +45,7 @@ struct ScanPageView: View {
     /// 무료 100개를 다 채웠을 때 페이월. 그은 문장 · 페이지는 이 화면에 그대로 남아 있다.
     @State private var paywallFeature: BookmarkShotFeature?
     /// 문장을 고르는 길. VoiceOver 가 켜져 있으면 목록으로 시작한다 (→ SentenceListView).
-    @State private var pickMode: PickMode = UIAccessibility.isVoiceOverRunning ? .list : .swipe
+    @State private var pickMode: PickMode = VoiceOver.isRunning ? .list : .swipe
     /// 저장하면 가볍게 떨린다
     @State private var savedCount = 0
 
@@ -83,13 +83,13 @@ struct ScanPageView: View {
             .navigationTitle(isBatch && step != .pickPhoto
                              ? String(localized: "사진 \(queuePosition)/\(queueTotal)")
                              : String(localized: "구절 스크랩"))
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { dismiss() } label: { Label("닫기", systemImage: "xmark") }
                 }
                 if isBatch, step == .selectRegion || step == .highlight {
-                    ToolbarItem(placement: .bottomBar) {
+                    ToolbarItem(placement: .barBottom) {
                         Button { finishCurrentPhoto() } label: {
                             Label(queue.isEmpty ? String(localized: "이 사진 건너뛰고 마치기") : String(localized: "이 사진 건너뛰기"),
                                   systemImage: "forward")
@@ -159,9 +159,15 @@ struct ScanPageView: View {
                 .font(.system(size: 64))
                 .foregroundStyle(.tint)
                 .accessibilityHidden(true)
+            #if os(macOS)
+            Text("마음에 드는 구절이 있는\n페이지 사진을 끌어다 놓으세요")
+                .font(.title3.weight(.semibold))
+                .multilineTextAlignment(.center)
+            #else
             Text("마음에 드는 구절이 있는\n페이지를 찍어주세요")
                 .font(.title3.weight(.semibold))
                 .multilineTextAlignment(.center)
+            #endif
             Text("페이지를 반듯하게 펴서 담은 뒤,\n원하는 문장을 손가락으로 스윽 문질러 골라낼 수 있어요.")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
@@ -171,7 +177,11 @@ struct ScanPageView: View {
                 Button {
                     pickerSource = .camera
                 } label: {
+                    #if os(macOS)
+                    Label("이미지 파일 넣기", systemImage: "photo.badge.plus")
+                    #else
                     Label("카메라로 찍기", systemImage: "camera.fill")
+                    #endif
                 }
                 .buttonStyle(.brandPrimary)
 
@@ -191,6 +201,16 @@ struct ScanPageView: View {
             .padding(.horizontal, Theme.screenPadding)
             .padding(.bottom, 24)
         }
+        #if os(macOS)
+        // 맥: 페이지 사진 파일을 이 창 어디에 놓아도 바로 시작한다
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .contentShape(.rect)
+        .dropDestination(for: URL.self) { urls, _ in
+            guard let image = urls.lazy.compactMap(ImagePicker.image(at:)).first else { return false }
+            begin(with: image)
+            return true
+        }
+        #endif
     }
 
     @ViewBuilder
@@ -266,7 +286,7 @@ struct ScanPageView: View {
                                 .font(.footnote)
                                 .foregroundStyle(.secondary)
                             TextField("자동", text: $pageNumberText)
-                                .keyboardType(.numberPad)
+                                .numberPadKeyboard()
                                 .textFieldStyle(.roundedBorder)
                                 .frame(width: 64)
                         }
@@ -275,7 +295,7 @@ struct ScanPageView: View {
                     TextEditor(text: $extractedText)
                         .frame(height: extractedHeight)
                         .padding(6)
-                        .background(Color(.secondarySystemBackground))
+                        .background(Color.secondaryBackground)
                         .clipShape(RoundedRectangle(cornerRadius: 8))
                         .overlay(alignment: .center) {
                             if extractedText.isEmpty {
@@ -294,7 +314,7 @@ struct ScanPageView: View {
     // MARK: - Actions
 
     /// 사진 한 장으로 시작한다 → 페이지 영역을 자동 추정한 값으로 영역 선택 화면.
-    private func begin(with image: UIImage) {
+    private func begin(with image: PlatformImage) {
         rawImage = image
         pageImage = nil
         ocrResult = nil
@@ -333,7 +353,7 @@ struct ScanPageView: View {
         currentPhotoID = item.itemIdentifier
         step = .processing
         Task {
-            if let data = try? await item.loadTransferable(type: Data.self), let image = UIImage(data: data) {
+            if let data = try? await item.loadTransferable(type: Data.self), let image = PlatformImage(data: data) {
                 begin(with: image)
                 if isBatch { announce(String(localized: "사진 \(queuePosition)/\(queueTotal)")) }
             } else {
@@ -359,7 +379,7 @@ struct ScanPageView: View {
         }
     }
 
-    private func runOCR(on image: UIImage) async {
+    private func runOCR(on image: PlatformImage) async {
         step = .processing
         do {
             let result = try await OCRService.recognizeText(in: image)
