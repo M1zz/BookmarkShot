@@ -11,9 +11,6 @@ struct ContentView: View {
     /// 위젯 공유 저장소 동기화용. 스크랩·즐겨찾기 변화를 감지해 스냅샷을 갱신한다.
     @Query private var quotes: [Quote]
 
-    /// 지원(설정) 시트 표시 여부
-    @State private var showSupport = false
-
     @State private var selectedTab = ScreenshotMode.initialTab
     @Bindable private var router = BookmarkShotRouter.shared
     @Environment(\.modelContext) private var modelContext
@@ -70,23 +67,10 @@ struct ContentView: View {
             if ScreenshotMode.opensScanPage {
                 screenshotScanBook = ScreenshotMode.pageBook(in: books)
             } else if ScreenshotMode.scene == .settings {
-                showSupport = true
+                router.showsSupport = true
             }
         }
-        .overlay(alignment: .topTrailing) {
-            Button {
-                showSupport = true
-            } label: {
-                Image(systemName: "gearshape")
-                    .font(.title3)
-                    .padding(10)
-                    .background(.regularMaterial, in: Circle())
-            }
-            .accessibilityLabel("설정")
-            .padding(.top, 8)
-            .padding(.trailing, 12)
-        }
-        .sheet(isPresented: $showSupport) {
+        .sheet(isPresented: $router.showsSupport) {
             BookmarkShotSupportView()
         }
         // Siri · Spotlight 에서 고른 문장 · 스캔할 책 (→ BookmarkShotIntents.swift)
@@ -110,7 +94,7 @@ struct ContentView: View {
             }
         }
         .onChange(of: purchases.graduationIsDue, initial: true) { _, due in
-            guard due, !showsGraduation, paywallFeature == nil, !showSupport else { return }
+            guard due, !showsGraduation, paywallFeature == nil, !router.showsSupport else { return }
             purchases.markGraduationOffered()
             showsGraduation = true
         }
@@ -152,6 +136,20 @@ private struct CelebrationsUnlessScreenshot: ViewModifier {
             content
         } else {
             content.leeoCelebrations(appName: BookmarkShotSpec.appName)
+        }
+    }
+}
+
+/// 탭마다 내비게이션 막대 오른쪽 위에 다는 톱니. 막대 안에 서므로 그 탭의 다른 단추를 덮지 않는다.
+/// 펼친 듀오 · 넓은 아이패드에서는 왼쪽 판에 달지 않는다 — 오른쪽 판의 오늘의 문장에 하나만.
+struct SettingsToolbarItem: ToolbarContent {
+    var body: some ToolbarContent {
+        ToolbarItem(placement: .topBarTrailing) {
+            Button {
+                BookmarkShotRouter.shared.showsSupport = true
+            } label: {
+                Label("설정", systemImage: "gearshape")
+            }
         }
     }
 }

@@ -73,6 +73,7 @@ struct DailyReviewView: View {
                     }
                     .disabled(quotes.isEmpty)
                 }
+                SettingsToolbarItem()
             }
             .onChange(of: tag) { index = 0; round = 0 }
             .task(id: "\(round)|\(tag ?? "")|\(quotes.count)") { refreshPicks() }

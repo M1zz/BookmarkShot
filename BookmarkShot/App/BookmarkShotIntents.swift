@@ -25,6 +25,8 @@ final class BookmarkShotRouter {
     /// 열어 달라는 문장 · 스캔할 책. ContentView 가 시트로 열고 비운다.
     var quoteID: PersistentIdentifier?
     var scanBookID: PersistentIdentifier?
+    /// 설정(지원) 시트. 탭마다 툴바의 톱니가 켠다.
+    var showsSupport = false
 }
 
 extension PersistentIdentifier {

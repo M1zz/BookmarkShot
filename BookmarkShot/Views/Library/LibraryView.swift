@@ -22,7 +22,11 @@ struct LibraryView: View {
         NavigationStack {
             Group {
                 if books.isEmpty {
-                    emptyState
+                    // 큰 글자에서 안내가 화면을 넘치면 스크롤해 단추까지 닿게 한다
+                    ViewThatFits(in: .vertical) {
+                        emptyState
+                        ScrollView { emptyState }
+                    }
                 } else {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 16) {
@@ -69,6 +73,7 @@ struct LibraryView: View {
                     .accessibilityLabel("책 추가")
                     .keyboardShortcut("n")
                 }
+                if !picksIntoPane { SettingsToolbarItem() }
             }
             .sheet(isPresented: $showAddBook) {
                 AddBookView()

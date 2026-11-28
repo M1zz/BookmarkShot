@@ -84,6 +84,7 @@ struct AllQuotesView: View {
                     .accessibilityLabel("즐겨찾기")
                     .accessibilityAddTraits(favoritesOnly ? .isSelected : [])
                 }
+                if !picksIntoPane { SettingsToolbarItem() }
             }
         }
     }
