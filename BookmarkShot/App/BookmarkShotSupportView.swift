@@ -90,8 +90,6 @@ struct BookmarkShotSupportView: View {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
-        } header: {
-            Text("밑줄 Plus · Pro")
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)

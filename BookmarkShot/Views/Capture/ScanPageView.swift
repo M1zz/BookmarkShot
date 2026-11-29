@@ -168,10 +168,6 @@ struct ScanPageView: View {
                 .font(.title3.weight(.semibold))
                 .multilineTextAlignment(.center)
             #endif
-            Text("페이지를 반듯하게 펴서 담은 뒤,\n원하는 문장을 손가락으로 스윽 문질러 골라낼 수 있어요.")
-                .font(.footnote)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
             Spacer()
             VStack(spacing: 12) {
                 Button {
