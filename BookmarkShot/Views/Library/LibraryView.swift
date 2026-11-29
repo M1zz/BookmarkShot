@@ -22,10 +22,16 @@ struct LibraryView: View {
         NavigationStack {
             Group {
                 if books.isEmpty {
-                    // 큰 글자에서 안내가 화면을 넘치면 스크롤해 단추까지 닿게 한다
-                    ViewThatFits(in: .vertical) {
-                        emptyState
-                        ScrollView { emptyState }
+                    // 큰 글자에서 안내가 화면을 넘치면 스크롤해 단추까지 닿게 한다.
+                    // ⚠️ ViewThatFits 로는 안 된다 — ContentUnavailableView 는 받은 높이에 늘 "맞는다" 고 답해
+                    //    스크롤 쪽이 골라지지 않았고, 단추가 탭 줄 밑으로 넘쳤다(실기기 AX5).
+                    //    늘 스크롤 안에 두고, 짧을 때는 화면 높이만큼 늘려 가운데에 둔다.
+                    GeometryReader { proxy in
+                        ScrollView {
+                            emptyState
+                                .frame(maxWidth: .infinity, minHeight: proxy.size.height)
+                        }
+                        .scrollBounceBehavior(.basedOnSize)
                     }
                 } else {
                     ScrollView {
