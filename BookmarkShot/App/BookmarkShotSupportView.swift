@@ -174,9 +174,9 @@ struct BookmarkShotSupportView: View {
         } header: {
             Text("다시 만나기")
         } footer: {
-            Text(reminderDenied
-                 ? String(localized: "알림이 꺼져 있어요. 설정 앱 ▸ 알림 ▸ 밑줄에서 켤 수 있어요.")
-                 : String(localized: "정한 시각에 모은 문장 하나를 알림으로 보내 드려요."))
+            if reminderDenied {
+                Text("알림이 꺼져 있어요. 설정 앱 ▸ 알림 ▸ 밑줄에서 켤 수 있어요.")
+            }
         }
     }
 

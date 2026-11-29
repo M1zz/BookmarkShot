@@ -60,14 +60,8 @@ struct BookDetailView: View {
                                              reached: purchases.tier == .pro
                                                  ? BookmarkShotTipMoments.reached(quotes: totalQuoteCount) : [])
 
-            Section {
-                if book.sortedQuotes.isEmpty {
-                    Text("아직 스크랩한 문장이 없어요.\n아래 버튼으로 첫 구절을 담아보세요.")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .center)
-                        .padding(.vertical, 12)
-                } else {
+            if !book.sortedQuotes.isEmpty {
+                Section {
                     ForEach(book.sortedQuotes) { quote in
                         NavigationLink {
                             QuoteDetailView(quote: quote)
@@ -76,9 +70,9 @@ struct BookDetailView: View {
                         }
                     }
                     .onDelete(perform: deleteQuotes)
+                } header: {
+                    Text("스크랩한 문장")
                 }
-            } header: {
-                Text("스크랩한 문장")
             }
         }
         .groupedListStyle()
