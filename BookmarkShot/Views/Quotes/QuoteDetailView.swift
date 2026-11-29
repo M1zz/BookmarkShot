@@ -12,6 +12,7 @@ struct QuoteDetailView: View {
     @Bindable var quote: Quote
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
 
     @State private var showOriginalImage = false
     @State private var shareImage: PlatformImage?
@@ -92,6 +93,11 @@ struct QuoteDetailView: View {
                 ShareLink(item: shareText) {
                     Label("텍스트로 공유", systemImage: "square.and.arrow.up")
                 }
+                Button {
+                    continueInThinkFlow()
+                } label: {
+                    Label("이어생각에서 이어 생각하기", systemImage: "arrow.up.forward.app")
+                }
                 Button(role: .destructive) {
                     modelContext.delete(quote)
                     try? modelContext.save()
@@ -137,6 +143,22 @@ struct QuoteDetailView: View {
         }
         .onDisappear {
             try? modelContext.save()
+        }
+    }
+
+    /// 이 문장을 이어생각의 새 생각 출발 문장으로 넘긴다 (thinkflow://handoff/thought?text=…).
+    /// 이어생각은 채워진 새 글 화면만 열고 저장은 사용자가 한다. 앱이 없으면 App Store 를 연다.
+    private func continueInThinkFlow() {
+        var link = URLComponents()
+        link.scheme = "thinkflow"
+        link.host = "handoff"
+        link.path = "/thought"
+        link.queryItems = [URLQueryItem(name: "text", value: String(quote.citation.prefix(300)))]
+        guard let url = link.url else { return }
+        openURL(url) { accepted in
+            if !accepted, let store = URL(string: "https://apps.apple.com/app/id6779270691") {
+                openURL(store)
+            }
         }
     }
 
