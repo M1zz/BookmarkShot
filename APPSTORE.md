@@ -24,7 +24,7 @@ https://m1zz.github.io/BookmarkShot/
 
 ### 키워드
 
-감성글귀,독서인증,글귀저장,문장저장,텍스트인식,책문장,문장기록,책기록,밑줄긋기,노트,독서습관,책스크랩,독서메모,책사진,문장노트
+감성글귀,독서인증,글귀저장,문장저장,텍스트인식,독서습관,독서메모,문장노트,필사,독서노트,명언,구절,인용구,하이라이트,형광펜,독후감,독서일기,책갈피,좋은글,문구,서재,노트,OCR
 
 ### 프로모션 텍스트
 
@@ -91,7 +91,7 @@ Snap a page, swipe to save
 
 ### 키워드
 
-underline,excerpt,marginalia,commonplace,book club,booklover,text scanner,annotation,readers,novel
+underline,excerpt,marginalia,commonplace,highlights,booklover,text scanner,annotation,readers,novel
 
 ### 프로모션 텍스트
 
@@ -359,7 +359,7 @@ Bookmark Shot：本の一文を保存
 
 ### 키워드
 
-抜き書き,アンダーライン,名文,紙の本,名言集,フレーズ,文字起こし,読書日記,本 記録,読書管理,読書アプリ,引用,詩集,語録,文学,ハイライト,蔵書,名言,読書メモ,マーカー,エッセイ,文字認識
+抜き書き,アンダーライン,名文,紙の本,名言集,フレーズ,文字起こし,読書日記,書き写し,読書管理,読書アプリ,引用,詩集,語録,文学,ハイライト,蔵書,名言,読書メモ,マーカー,エッセイ,文字認識
 
 ### 프로모션 텍스트
 
@@ -1434,7 +1434,7 @@ Zakreślaj palcem na zdjęciu
 
 ### 키워드
 
-cytaty,książki,dziennik,czytelniczy,czytanie,notatki,zakreślacz,skaner,zdania,powieść,wiersze
+cytaty,książki,dziennik,czytelniczy,czytanie,notatki,zakreślacz,skaner,zdania,powieść,wiersze,ocr
 
 ### 프로모션 텍스트
 
