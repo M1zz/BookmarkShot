@@ -41094,6 +41094,1246 @@
           }
         }
       }
+    },
+    "건너뛰기" : {
+      "comment" : "Onboarding: skip button",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تخطي"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přeskočit"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spring over"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παράλειψη"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitir"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohita"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lewati"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "건너뛰기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hopp over"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overslaan"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomiń"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pular"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропустить"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoppa över"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้าม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geç"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bỏ qua"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跳过"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "略過"
+          }
+        }
+      }
+    },
+    "다음" : {
+      "comment" : "Onboarding: next button",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التالي"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Další"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Næste"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επόμενο"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siguiente"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuraava"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivant"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanjut"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avanti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次へ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다음"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neste"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dalej"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Далее"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nästa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถัดไป"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İleri"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一步"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一步"
+          }
+        }
+      }
+    },
+    "마음에 닿은 문장에 밑줄을 그어 보세요" : {
+      "comment" : "Onboarding step 1 title: the user drags a finger over the sample page",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضع خطًا تحت جملة لامست قلبك"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podtrhněte větu, která vás zasáhne"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Understreg en sætning, der rører dig"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unterstreiche einen Satz, der dich berührt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Υπογράμμισε μια φράση που σε αγγίζει"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Underline a sentence that speaks to you"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Underline a sentence that speaks to you"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subraya una frase que te llegue"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alleviivaa lause, joka koskettaa sinua"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soulignez une phrase qui vous touche"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garis bawahi kalimat yang menyentuh hatimu"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sottolinea una frase che ti tocca"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "心に響いた一文に線を引いてみましょう"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마음에 닿은 문장에 밑줄을 그어 보세요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strek under en setning som berører deg"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onderstreep een zin die je raakt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podkreśl zdanie, które cię porusza"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sublinhe um trecho que tocou você"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подчеркните фразу, которая вас тронула"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stryk under en mening som berör dig"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขีดเส้นใต้ประโยคที่โดนใจคุณ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sana dokunan bir cümlenin altını çiz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gạch chân một câu chạm đến bạn"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "给打动你的那句话划线试试"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為打動你的那句話畫線試試"
+          }
+        }
+      }
+    },
+    "책을 읽다 마음에 닿는 문장을 만나면 잠시 멈추게 된다. 그 문장은 오래 남아 다른 날의 나를 붙잡아 준다. 한 번 읽고 지나가기에는 아까운 문장이 있다. 그래서 우리는 밑줄을 긋는다." : {
+      "comment" : "Onboarding: text printed on the sample book page the user underlines. An original, warm 4-sentence paragraph about reading and underlining, natural in this language.",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حين تلامسنا جملة ونحن نقرأ، نتوقف لحظة. تبقى معنا طويلًا وتسندنا في يوم آخر. بعض الجمل أجمل من أن تُقرأ مرة واحدة. لذلك نضع تحتها خطًا."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když nás při čtení zasáhne nějaká věta, na chvíli se zastavíme. Zůstane s námi dlouho a podrží nás v jiný den. Některé věty jsou příliš dobré na to, abychom je četli jen jednou. Proto je podtrháváme."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når en sætning rører os under læsningen, stopper vi op et øjeblik. Den bliver hos os længe og giver os fodfæste en anden dag. Nogle sætninger er for gode til kun at blive læst én gang. Derfor understreger vi dem."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn uns beim Lesen ein Satz berührt, halten wir kurz inne. Er bleibt lange bei uns und gibt uns an einem anderen Tag Halt. Manche Sätze sind zu schade, um sie nur einmal zu lesen. Darum unterstreichen wir sie."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν μια φράση μάς αγγίζει καθώς διαβάζουμε, σταματάμε για λίγο. Μένει μαζί μας για καιρό και μας στηρίζει μια άλλη μέρα. Κάποιες φράσεις είναι πολύ όμορφες για να τις διαβάσεις μόνο μία φορά. Γι’ αυτό τις υπογραμμίζουμε."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When a sentence in a book touches you, you pause for a moment. It stays with you and holds you up on another day. Some sentences are too good to read only once. That is why we underline them."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When a sentence in a book touches you, you pause for a moment. It stays with you and holds you up on another day. Some sentences are too good to read only once. That is why we underline them."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando al leer una frase nos llega, nos detenemos un momento. Se queda con nosotros y nos sostiene otro día. Hay frases demasiado buenas para leerlas una sola vez. Por eso las subrayamos."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun lause koskettaa lukiessa, pysähdymme hetkeksi. Se jää mieleen pitkäksi aikaa ja kannattelee meitä toisena päivänä. Jotkin lauseet ovat liian hyviä luettaviksi vain kerran. Siksi alleviivaamme ne."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quand une phrase nous touche au fil de la lecture, on s’arrête un instant. Elle reste longtemps en nous et nous soutient un autre jour. Certaines phrases méritent mieux qu’une seule lecture. Alors on les souligne."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat membaca, kita berhenti sejenak ketika sebuah kalimat menyentuh hati. Kalimat itu tinggal lama bersama kita dan menguatkan kita di hari lain. Ada kalimat yang terlalu berharga untuk dibaca sekali saja. Karena itu kita menggarisbawahinya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando leggendo una frase ci tocca, ci fermiamo un istante. Resta con noi a lungo e ci sostiene in un altro giorno. Certe frasi sono troppo belle per leggerle una volta sola. Per questo le sottolineiamo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本を読んでいて心に響く一文に出会うと、ふと手が止まる。その一文は長く胸に残り、別の日の自分を支えてくれる。一度読んで通り過ぎるには惜しい文がある。だから私たちは線を引く。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "책을 읽다 마음에 닿는 문장을 만나면 잠시 멈추게 된다. 그 문장은 오래 남아 다른 날의 나를 붙잡아 준다. 한 번 읽고 지나가기에는 아까운 문장이 있다. 그래서 우리는 밑줄을 긋는다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når en setning berører oss under lesingen, stopper vi opp et øyeblikk. Den blir værende lenge og gir oss støtte en annen dag. Noen setninger er for gode til å leses bare én gang. Derfor streker vi under dem."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als een zin je raakt tijdens het lezen, sta je even stil. Hij blijft lang bij je en geeft je op een andere dag houvast. Sommige zinnen zijn te mooi om maar één keer te lezen. Daarom onderstrepen we ze."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy podczas lektury porusza nas jakieś zdanie, zatrzymujemy się na chwilę. Zostaje z nami na długo i podtrzymuje nas innego dnia. Niektóre zdania są zbyt dobre, by przeczytać je tylko raz. Dlatego je podkreślamy."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando uma frase nos toca durante a leitura, paramos por um instante. Ela fica com a gente por muito tempo e nos ampara em outro dia. Algumas frases são boas demais para ler uma vez só. Por isso, a gente sublinha."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда во время чтения нас трогает какая-то фраза, мы ненадолго останавливаемся. Она надолго остаётся с нами и поддерживает в другой день. Некоторые фразы слишком хороши, чтобы прочитать их лишь однажды. Поэтому мы их подчёркиваем."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När en mening berör oss under läsningen stannar vi upp en stund. Den följer med oss länge och ger oss stöd en annan dag. Vissa meningar är för fina för att läsas bara en gång. Därför stryker vi under dem."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวลาอ่านหนังสือแล้วเจอประโยคที่โดนใจ เราจะหยุดอ่านสักครู่ ประโยคนั้นจะอยู่กับเราไปอีกนาน และคอยประคองใจเราในวันอื่น บางประโยคดีเกินกว่าจะอ่านผ่านไปเพียงครั้งเดียว เราจึงขีดเส้นใต้ไว้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okurken bir cümle bize dokunduğunda bir an dururuz. O cümle uzun süre bizimle kalır ve başka bir gün bize güç verir. Bazı cümleler yalnızca bir kez okunamayacak kadar güzeldir. Bu yüzden altlarını çizeriz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi đọc sách mà gặp một câu chạm đến lòng mình, ta dừng lại một chút. Câu ấy ở lại rất lâu và nâng đỡ ta vào một ngày khác. Có những câu quá đẹp để chỉ đọc một lần. Vì thế ta gạch chân chúng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "读书时遇到触动心弦的句子，总会停下来片刻。那句话会久久留在心里，在另一天扶住我们。有些句子，读一遍就放过太可惜。所以我们为它划线。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "讀書時遇到觸動心弦的句子，總會停下來片刻。那句話會久久留在心裡，在另一天扶住我們。有些句子，讀一遍就放過太可惜。所以我們為它畫線。"
+          }
+        }
+      }
+    },
+    "그은 문장은 카드로 남아요" : {
+      "comment" : "Onboarding step 2 title: underlined sentences are kept as quote cards",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كل جملة تضع تحتها خطًا تصبح بطاقة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Každá podtržená věta se stane kartičkou"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hver understreget sætning bliver til et kort"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeder unterstrichene Satz wird zur Karte"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάθε υπογραμμισμένη φράση γίνεται κάρτα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every line you underline becomes a card"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every line you underline becomes a card"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada frase subrayada se convierte en una tarjeta"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jokaisesta alleviivatusta lauseesta tulee kortti"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaque phrase soulignée devient une carte"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setiap kalimat yang digarisbawahi menjadi kartu"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogni frase sottolineata diventa una scheda"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線を引いた一文はカードになります"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그은 문장은 카드로 남아요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hver setning du streker under, blir et kort"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elke onderstreepte zin wordt een kaart"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każde podkreślone zdanie staje się kartą"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada trecho sublinhado vira um cartão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждая подчёркнутая фраза становится карточкой"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varje understruken mening blir ett kort"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทุกประโยคที่ขีดเส้นใต้จะกลายเป็นการ์ด"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altını çizdiğin her cümle bir karta dönüşür"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi câu bạn gạch chân sẽ thành một thẻ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "划过线的句子会变成卡片"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "畫過線的句子會變成卡片"
+          }
+        }
+      }
+    },
+    "책마다 모이고, 오늘의 문장으로 다시 만나요." : {
+      "comment" : "Onboarding step 2 detail",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تُجمع حسب الكتاب وتعود إليك في اقتباس اليوم."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Řadí se podle knih a vracejí se jako Citát dne."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De samles efter bog og vender tilbage som Dagens citat."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie sammeln sich pro Buch und kommen als Zitat des Tages zurück."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μαζεύονται ανά βιβλίο και επιστρέφουν ως Απόσπασμα της ημέρας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "They gather by book and come back as Today’s Quote."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "They gather by book and come back as Today’s Quote."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se agrupan por libro y vuelven como Cita del día."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne kootaan kirjoittain ja palaavat Päivän lainauksena."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elles se rangent par livre et reviennent en Citation du jour."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalimat terkumpul per buku dan kembali sebagai Kutipan Hari Ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si raccolgono per libro e tornano come Citazione del giorno."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本ごとにまとまり、「今日の一文」でまた出会えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "책마다 모이고, 오늘의 문장으로 다시 만나요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De samles per bok og kommer tilbake som Dagens sitat."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ze worden per boek verzameld en komen terug als Citaat van de dag."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gromadzą się według książek i wracają jako Cytat dnia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eles se juntam por livro e voltam como Trecho do dia."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Они собираются по книгам и возвращаются как Цитата дня."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De samlas per bok och kommer tillbaka som Dagens citat."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รวมไว้ตามหนังสือแต่ละเล่ม และกลับมาให้อ่านอีกครั้งในประโยคประจำวัน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kitaplara göre toplanır ve Günün Alıntısı olarak geri döner."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chúng được gom theo từng cuốn sách và trở lại trong Câu của hôm nay."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按书汇集，还会在“今日一句”里与你重逢。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依書彙整，還會在「今日一句」裡與你重逢。"
+          }
+        }
+      }
+    },
+    "이제 내 책으로 시작해요" : {
+      "comment" : "Onboarding step 3 title",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ الآن بكتابك"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teď začněte s vlastní knihou"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start nu med din egen bog"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt mit deinem eigenen Buch loslegen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τώρα ξεκίνα με το δικό σου βιβλίο"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now start with your own book"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now start with your own book"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ahora empieza con tu propio libro"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aloita nyt omalla kirjallasi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencez avec votre propre livre"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sekarang mulai dengan bukumu sendiri"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ora inizia con il tuo libro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さあ、あなたの本で始めましょう"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이제 내 책으로 시작해요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begynn nå med din egen bok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begin nu met je eigen boek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teraz zacznij od własnej książki"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agora comece com o seu livro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Теперь начните со своей книги"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja nu med din egen bok"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่มกับหนังสือของคุณเองได้เลย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şimdi kendi kitabınla başla"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giờ hãy bắt đầu với cuốn sách của bạn"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "现在从你自己的书开始"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在從你自己的書開始"
+          }
+        }
+      }
+    },
+    "표지를 찍어 책을 꽂고, 마음에 드는 페이지를 찍어 밑줄을 그어요. 찍을 때 카메라를 써요." : {
+      "comment" : "Onboarding step 3 detail: explains why the camera is used before asking permission",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صوّر الغلاف لتضيف الكتاب إلى رفّك، ثم صوّر صفحة لتضع خطًا تحت ما يعجبك. تُستخدم الكاميرا لالتقاط هذه الصور."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyfoťte obálku a zařaďte knihu, pak vyfoťte stránku a podtrhněte. Fotoaparát slouží k pořízení těchto fotek."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag et billede af omslaget for at sætte bogen på hylden og derefter af en side for at understrege. Kameraet bruges til disse billeder."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografiere das Cover, um ein Buch ins Regal zu stellen, dann eine Seite, um zu unterstreichen. Dafür wird die Kamera verwendet."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωτογράφισε το εξώφυλλο για να βάλεις το βιβλίο στο ράφι και μετά μια σελίδα για να υπογραμμίσεις. Η κάμερα χρησιμοποιείται για αυτές τις φωτογραφίες."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snap the cover to shelve a book, then snap a page and underline. The camera is used to take these photos."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snap the cover to shelve a book, then snap a page and underline. The camera is used to take these photos."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografía la portada para guardar el libro y luego una página para subrayar. La cámara se usa para hacer estas fotos."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvaa kansi lisätäksesi kirjan hyllyyn ja sitten sivu alleviivataksesi. Kameraa käytetään näihin kuviin."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photographiez la couverture pour ranger le livre, puis une page pour souligner. L’appareil photo sert à prendre ces photos."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto sampulnya untuk menaruh buku di rak, lalu foto halamannya untuk menggarisbawahi. Kamera dipakai untuk mengambil foto ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografa la copertina per aggiungere il libro, poi una pagina per sottolineare. La fotocamera serve per scattare queste foto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表紙を撮って本棚に加え、気になるページを撮って線を引きます。撮影にカメラを使います。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표지를 찍어 책을 꽂고, 마음에 드는 페이지를 찍어 밑줄을 그어요. 찍을 때 카메라를 써요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta bilde av omslaget for å sette boken i hylla, og så av en side for å streke under. Kameraet brukes til disse bildene."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografeer de kaft om een boek toe te voegen, daarna een pagina om te onderstrepen. Hiervoor wordt de camera gebruikt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrób zdjęcie okładki, aby dodać książkę, a potem strony, aby podkreślić. Aparat służy do robienia tych zdjęć."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografe a capa para guardar o livro e depois uma página para sublinhar. A câmera é usada para tirar essas fotos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сфотографируйте обложку, чтобы добавить книгу, а затем страницу, чтобы подчеркнуть. Камера нужна для этих снимков."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fota omslaget för att ställa boken i hyllan och sedan en sida för att stryka under. Kameran används för de här bilderna."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ่ายปกเพื่อเพิ่มหนังสือเข้าชั้น แล้วถ่ายหน้าที่ชอบเพื่อขีดเส้นใต้ แอปใช้กล้องเพื่อถ่ายรูปเหล่านี้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kitabı rafa eklemek için kapağın, altını çizmek için de sayfanın fotoğrafını çek. Kamera bu fotoğraflar için kullanılır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chụp bìa để thêm sách vào kệ, rồi chụp một trang để gạch chân. Máy ảnh được dùng để chụp những ảnh này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拍下封面把书放上书架，再拍下喜欢的那一页来划线。拍照时会用到相机。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拍下封面把書放上書架，再拍下喜歡的那一頁來畫線。拍照時會用到相機。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

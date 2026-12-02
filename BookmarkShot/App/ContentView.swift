@@ -26,6 +26,12 @@ struct ContentView: View {
     @State private var showsGraduation = false
     /// 할인 배너에서 연 페이월
     @State private var showsSalePaywall = false
+    /// 첫 실행 안내를 봤는가. 책도 문장도 없는 새 설치에서만 띄운다 (→ OnboardingView).
+    @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    @State private var showsOnboarding = false
+    /// 안내 끝에서 [첫 책 추가하기] 를 눌렀으면 안내가 닫힌 뒤 책 추가를 연다
+    @State private var addsBookAfterOnboarding = false
+    @State private var showsAddBook = false
 
     var body: some View {
         TabView(selection: $selectedTab) {
@@ -73,6 +79,19 @@ struct ContentView: View {
                 router.showsSupport = true
             }
         }
+        #if os(iOS)
+        .task { decideOnboarding() }
+        .fullScreenCover(isPresented: $showsOnboarding, onDismiss: {
+            if addsBookAfterOnboarding {
+                addsBookAfterOnboarding = false
+                selectedTab = 0
+                showsAddBook = true
+            }
+        }) {
+            OnboardingView(onFinish: finishOnboarding)
+        }
+        .sheet(isPresented: $showsAddBook) { AddBookView() }
+        #endif
         .sheet(isPresented: $router.showsSupport) {
             BookmarkShotSupportView()
         }
@@ -115,6 +134,26 @@ struct ContentView: View {
         // 스크린샷 데모에서는 띄우지 않는다 — 스토어 그림에 하트가 찍히지 않게.
         .modifier(CelebrationsUnlessScreenshot())
     }
+
+    #if os(iOS)
+    /// 새 설치(책도 문장도 없음)면 안내를 띄우고, 이미 모은 게 있으면 본 것으로 적어 둔다.
+    private func decideOnboarding() {
+        guard !hasSeenOnboarding, !ScreenshotMode.isActive else { return }
+        if books.isEmpty && quotes.isEmpty {
+            showsOnboarding = true
+        } else {
+            hasSeenOnboarding = true
+        }
+    }
+
+    private func finishOnboarding(_ outcome: OnboardingView.Outcome) {
+        hasSeenOnboarding = true
+        LeeoAnalyticsCenter.track(.custom(name: outcome == .skipped ? "onboarding_skipped" : "onboarding_completed",
+                                          parameters: [:]))
+        addsBookAfterOnboarding = outcome == .addBook
+        showsOnboarding = false
+    }
+    #endif
 
     /// 스크랩 수·즐겨찾기·본문 변화를 담은 가벼운 시그니처 (변화 감지용)
     private var widgetSignature: [String] {
