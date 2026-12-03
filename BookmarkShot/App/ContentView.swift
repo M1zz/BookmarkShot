@@ -138,6 +138,13 @@ struct ContentView: View {
     #if os(iOS)
     /// 새 설치(책도 문장도 없음)면 안내를 띄우고, 이미 모은 게 있으면 본 것으로 적어 둔다.
     private func decideOnboarding() {
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") {
+            showsOnboarding = true
+            return
+        }
+        #endif
         guard !hasSeenOnboarding, !ScreenshotMode.isActive else { return }
         if books.isEmpty && quotes.isEmpty {
             showsOnboarding = true
