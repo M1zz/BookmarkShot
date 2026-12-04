@@ -1,5 +1,182 @@
 # 릴리즈 노트
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+문장을 이어생각에서 이어 생각할 수 있어요
+문장을 고칠 때 멈칫거리던 것을 고쳤어요
+큰 글자에서 단추가 가려지던 것을 고쳤어요
+겹치던 안내를 줄여 화면이 더 깔끔해요
+
+### 앱스토어 (English)
+
+Keep thinking about a quote in ThinkFlow
+Editing a quote no longer stutters
+Fixed buttons hidden with large text
+Cleaner screens with less repeated text
+
+### 앱스토어 (en-GB)
+
+Keep thinking about a quote in ThinkFlow
+Editing a quote no longer stutters
+Fixed buttons hidden with large text
+Cleaner screens with less repeated text
+
+### 앱스토어 (简体中文)
+
+可在 ThinkFlow 中就句子继续思考
+修复了编辑句子时卡顿的问题
+修复了大字号下按钮被遮住的问题
+减少了重复的提示，界面更清爽
+
+### 앱스토어 (繁體中文)
+
+可在 ThinkFlow 中就句子繼續思考
+修正了編輯句子時卡頓的問題
+修正了大字體下按鈕被遮住的問題
+減少重複的提示，畫面更清爽
+
+### 앱스토어 (日本語)
+
+文章をThinkFlowで考え続けられます
+文章の編集中に引っかかる問題を直しました
+大きな文字でボタンが隠れる問題を直しました
+重複していた案内を減らし、画面がすっきりしました
+
+### 앱스토어 (Русский)
+
+Продолжайте мысль о цитате в ThinkFlow
+Правка цитат больше не подтормаживает
+Кнопки видны и при крупном шрифте
+Экраны стали чище, без повторов
+
+### 앱스토어 (Español)
+
+Sigue pensando una cita en ThinkFlow
+Editar una cita ya no va a tirones
+Botones visibles con texto grande
+Pantallas más limpias, sin repeticiones
+
+### 앱스토어 (Deutsch)
+
+Zitate in ThinkFlow weiterdenken
+Zitate bearbeiten läuft wieder flüssig
+Tasten bei großer Schrift sichtbar
+Aufgeräumtere Ansichten ohne Doppelungen
+
+### 앱스토어 (Français)
+
+Poursuivez une citation dans ThinkFlow
+Modifier une citation est plus fluide
+Boutons visibles en grands caractères
+Des écrans plus clairs, sans répétitions
+
+### 앱스토어 (Italiano)
+
+Continua a riflettere in ThinkFlow
+Modificare una citazione è più fluido
+Pulsanti visibili anche con testo grande
+Schermate più pulite, senza ripetizioni
+
+### 앱스토어 (pt-BR)
+
+Continue pensando a citação no ThinkFlow
+Editar uma citação ficou mais fluido
+Botões visíveis mesmo com texto grande
+Telas mais limpas, sem textos repetidos
+
+### 앱스토어 (ไทย)
+
+คิดต่อจากประโยคได้ใน ThinkFlow
+แก้อาการกระตุกตอนแก้ไขประโยค
+แก้ปุ่มถูกบังเมื่อใช้ตัวอักษรขนาดใหญ่
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+
+### 앱스토어 (Tiếng Việt)
+
+Nghĩ tiếp về câu trích trong ThinkFlow
+Sửa câu trích không còn bị giật
+Nút không còn bị che khi dùng chữ lớn
+Màn hình gọn hơn, bớt nội dung lặp lại
+
+### 앱스토어 (Čeština)
+
+Rozvíjejte citát dál v ThinkFlow
+Úprava citátu se už nezadrhává
+Tlačítka jsou vidět i při velkém písmu
+Přehlednější obrazovky bez opakování
+
+### 앱스토어 (Dansk)
+
+Tænk videre over et citat i ThinkFlow
+Redigering af citater kører nu glat
+Knapper er synlige med stor tekst
+Renere skærme uden gentagelser
+
+### 앱스토어 (Ελληνικά)
+
+Συνεχίστε τη σκέψη σας στο ThinkFlow
+Πιο ομαλή επεξεργασία αποσπασμάτων
+Ορατά κουμπιά και με μεγάλο κείμενο
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+
+### 앱스토어 (Suomi)
+
+Jatka lainauksen pohdintaa ThinkFlow’ssa
+Lainauksen muokkaus ei enää nyi
+Painikkeet näkyvät myös isolla tekstillä
+Selkeämmät näkymät ilman toistoa
+
+### 앱스토어 (Indonesia)
+
+Lanjutkan merenungi kutipan di ThinkFlow
+Mengedit kutipan tidak lagi tersendat
+Tombol tetap terlihat dengan teks besar
+Layar lebih rapi tanpa teks berulang
+
+### 앱스토어 (Norsk bokmål)
+
+Tenk videre på et sitat i ThinkFlow
+Redigering av sitater hakker ikke lenger
+Knapper er synlige også med stor tekst
+Ryddigere skjermer uten gjentakelser
+
+### 앱스토어 (Nederlands)
+
+Denk verder over een citaat in ThinkFlow
+Een citaat bewerken hapert niet meer
+Knoppen zichtbaar bij grote tekst
+Rustigere schermen zonder herhaling
+
+### 앱스토어 (Polski)
+
+Rozwijaj myśl o cytacie w ThinkFlow
+Edycja cytatu już się nie zacina
+Przyciski widoczne przy dużym tekście
+Czytelniejsze ekrany bez powtórzeń
+
+### 앱스토어 (Svenska)
+
+Tänk vidare på ett citat i ThinkFlow
+Redigering av citat hackar inte längre
+Knappar syns även med stor text
+Renare vyer utan upprepningar
+
+### 앱스토어 (Türkçe)
+
+Alıntı üzerine ThinkFlow’da düşünün
+Alıntı düzenlerken takılma giderildi
+Büyük yazıda düğmeler artık gizlenmiyor
+Tekrarsız, daha sade ekranlar
+
+### 앱스토어 (아랍어)
+
+واصل التفكير في الاقتباس عبر ThinkFlow
+تعديل الاقتباس لم يعد يتقطّع
+الأزرار تظهر الآن مع النص الكبير
+شاشات أوضح بلا نصوص مكررة
+
 ## 1.0.6
 
 ### 앱스토어 (한국어)
