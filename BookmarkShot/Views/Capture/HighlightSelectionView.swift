@@ -105,16 +105,22 @@ struct HighlightSelectionView: View {
     /// preselectedText 에 해당하는 단어를 고른다 (글자만 비교 — 띄어쓰기 · 문장부호 · 대소문자 무시).
     private func applyPreselection() {
         guard let target = preselectedText, selectedWordIDs.isEmpty else { return }
+        // 글자 집합은 한 번만 만들고, 이어 붙인 길이는 따로 센다 — 글자마다 집합을 새로 만들고
+        // 단어마다 joined.count 를 처음부터 세면 쪽 하나에서도 메인이 멈칫했다
+        let kept = CharacterSet.letters.union(.decimalDigits)
         func letters(_ text: String) -> String {
-            String(text.folding(options: [.diacriticInsensitive, .caseInsensitive, .widthInsensitive], locale: nil).unicodeScalars.filter { CharacterSet.letters.union(.decimalDigits).contains($0) }.map(Character.init))
+            String(text.folding(options: [.diacriticInsensitive, .caseInsensitive, .widthInsensitive], locale: nil).unicodeScalars.filter { kept.contains($0) }.map(Character.init))
         }
         let words = ocr.allWords
         var joined = ""
+        var length = 0
         var ranges: [Range<Int>] = []
         for word in words {
             let part = letters(word.text)
-            ranges.append(joined.count..<(joined.count + part.count))
+            let count = part.count
+            ranges.append(length..<(length + count))
             joined += part
+            length += count
         }
         let goal = letters(target)
         guard goal.count >= 4 else { return }

@@ -32,10 +32,18 @@ final class QuoteSpeaker: NSObject, AVSpeechSynthesizerDelegate {
     func toggle(_ text: String) {
         if isSpeaking(text) { stop(); return }
         stop()
-        let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: Self.language(of: text))
         speakingText = text
-        synthesizer.speak(utterance)
+        Task {
+            // 언어 알아내기 · 목소리 찾기는 처음 부를 때 언어 모델과 음성 자산을 디스크에서 읽는다 —
+            // 메인에서 하면 '들려주기' 를 누른 순간 화면이 멈췄다. 뒤에서 찾고 읽기만 여기서.
+            let voice = await Task.detached(priority: .userInitiated) {
+                AVSpeechSynthesisVoice(language: Self.language(of: text))
+            }.value
+            guard speakingText == text else { return }   // 그새 멈췄거나 다른 글을 눌렀다
+            let utterance = AVSpeechUtterance(string: text)
+            utterance.voice = voice
+            synthesizer.speak(utterance)
+        }
     }
 
     func stop() {
@@ -44,7 +52,7 @@ final class QuoteSpeaker: NSObject, AVSpeechSynthesizerDelegate {
     }
 
     /// 문장의 언어 (BCP-47). 알 수 없으면 기기 언어.
-    private static func language(of text: String) -> String? {
+    nonisolated private static func language(of text: String) -> String? {
         NLLanguageRecognizer.dominantLanguage(for: text)?.rawValue
     }
 
