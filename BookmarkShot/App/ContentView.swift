@@ -32,29 +32,16 @@ struct ContentView: View {
     /// 안내 끝에서 [첫 책 추가하기] 를 눌렀으면 안내가 닫힌 뒤 책 추가를 연다
     @State private var addsBookAfterOnboarding = false
     @State private var showsAddBook = false
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 켜면 탭이 서재 · 문장 둘이고, 오늘의 문장은 문장 첫 줄에 선다
+    /// (→ Views/Notebook/NotebookViews.swift). 기본은 꺼짐.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         TabView(selection: $selectedTab) {
-            // 아이폰 듀오를 펴면 왼쪽(세로면 아래)에 이 탭, 오른쪽(위)에 고른 것 · 오늘의 문장이 선다.
-            // 접혀 있거나 보통 아이폰이면 `FoldTab` 은 이 탭만 그린다. 지금 화면 그대로다.
-            FoldTab { LibraryView() } result: { FoldBookResult() }
-                .tabItem {
-                    Label("서재", systemImage: "books.vertical.fill")
-                }
-                .tag(0)
-
-            FoldTab { AllQuotesView() } result: { FoldQuoteResult() }
-                .tabItem {
-                    Label("문장", systemImage: "quote.opening")
-                }
-                .tag(1)
-
-            DailyReviewView()
-                .tabItem {
-                    Label("오늘의 문장", systemImage: "sparkles")
-                }
-                .tag(2)
+            if newDesign { noteTabs } else { tabs }
         }
+        // 새 짜임에는 오늘의 문장 탭(2)이 없다. 그 탭에 있었다면 문장으로 옮긴다.
+        .onChange(of: newDesign, initial: true) { _, on in if on, selectedTab == 2 { selectedTab = 1 } }
         #if os(iOS)
         .foldTabBar(items: FoldTabs.items, selected: selectedTab) { selectedTab = $0 }
         #endif
@@ -133,6 +120,46 @@ struct ContentView: View {
         // 유료가 되면 콘페티, 모든 사용자가 한 번은 감사를 받는다 (LeeoStore 가 판정한다).
         // 스크린샷 데모에서는 띄우지 않는다 — 스토어 그림에 하트가 찍히지 않게.
         .modifier(CelebrationsUnlessScreenshot())
+    }
+
+    /// 새 짜임: 서재(차례) · 문장(필사 노트).
+    @ViewBuilder
+    private var noteTabs: some View {
+        FoldTab { NoteLibraryView() } result: { FoldBookResult() }
+            .tabItem {
+                Label("서재", systemImage: "books.vertical.fill")
+            }
+            .tag(0)
+
+        FoldTab { NoteQuotesView() } result: { FoldQuoteResult() }
+            .tabItem {
+                Label("문장", systemImage: "quote.opening")
+            }
+            .tag(1)
+    }
+
+    /// 지금 화면.
+    @ViewBuilder
+    private var tabs: some View {
+        // 아이폰 듀오를 펴면 왼쪽(세로면 아래)에 이 탭, 오른쪽(위)에 고른 것 · 오늘의 문장이 선다.
+        // 접혀 있거나 보통 아이폰이면 `FoldTab` 은 이 탭만 그린다. 지금 화면 그대로다.
+        FoldTab { LibraryView() } result: { FoldBookResult() }
+            .tabItem {
+                Label("서재", systemImage: "books.vertical.fill")
+            }
+            .tag(0)
+
+        FoldTab { AllQuotesView() } result: { FoldQuoteResult() }
+            .tabItem {
+                Label("문장", systemImage: "quote.opening")
+            }
+            .tag(1)
+
+        DailyReviewView()
+            .tabItem {
+                Label("오늘의 문장", systemImage: "sparkles")
+            }
+            .tag(2)
     }
 
     #if os(iOS)

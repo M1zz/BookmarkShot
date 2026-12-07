@@ -101,7 +101,7 @@ struct AllQuotesView: View {
 
 /// ⌘F 를 누르면 검색 칸에 바로 쓴다 (→ BookmarkShotRouter.wantsFind).
 /// 탭을 옮기며 이 화면이 막 뜬 때도 받도록, 값이 아니라 '바라는 중' 을 보고 받은 뒤 끈다.
-private struct FindShortcutFocus: ViewModifier {
+struct FindShortcutFocus: ViewModifier {
     @Bindable private var router = BookmarkShotRouter.shared
     @FocusState private var focused: Bool
 

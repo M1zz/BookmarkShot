@@ -97,12 +97,12 @@ struct FoldBookResult: View {
     var body: some View {
         if let book = pick.book {
             NavigationStack {
-                BookDetailView(book: book)
+                BookPane(book: book)
                     .toolbar { FoldCloseItem { pick.book = nil } }
             }
             .id(book.persistentModelID)
         } else {
-            DailyReviewView()
+            TodayPane()
         }
     }
 }
@@ -119,7 +119,7 @@ struct FoldQuoteResult: View {
             }
             .id(quote.persistentModelID)
         } else {
-            DailyReviewView()
+            TodayPane()
         }
     }
 }

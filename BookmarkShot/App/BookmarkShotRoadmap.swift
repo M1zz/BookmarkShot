@@ -17,6 +17,8 @@ import LeeoKit
 extension BookmarkShotSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 만들고 있어요
+        // 새 짜임(→ Views/Notebook/NotebookViews.swift). 켠 사람에게만 보인다.
+        .newDesign(),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: a11y.voiceover"),
               detail: NSLocalizedString("화면 읽기 기능이 책과 문장, 단추를 빠짐없이, 알맞은 순서로 읽어 줘요.", comment: "Roadmap item detail: a11y.voiceover")),
