@@ -6,8 +6,8 @@
 //  끈 화면(LibraryView · AllQuotesView · DailyReviewView · BookDetailView)은 그대로 남아 있다.
 //  모두에게 낼 때 로드맵 항목을 `.shipped` 로 옮기고 그 네 화면을 지운다.
 //
-//  본뜬 것: 책의 차례(서재) · 필사 노트(문장).
-//  - 서재는 차례다. 책 이름 …… 문장 수. 표지 그리드 · 그림자 · "N권을 모았어요" 는 없다.
+//  본뜬 것: 책장(서재) · 필사 노트(문장).
+//  - 서재는 표지 격자다(사용자 결정, 2026-12-08). 그림자 · 장식 아이콘 · "N권을 모았어요" 는 없다.
 //  - 문장은 필사 노트다. 문장 글자가 가장 크고(명조), 그 아래 어느 책 몇 쪽인지만 작게 선다.
 //  - 오늘의 문장은 탭이 아니라 노트 첫 줄이다. 넓은 아이패드 · 펼친 듀오에서는 오른쪽 판에 서 있다.
 //  - 색: 연필색(AccentColor)은 누를 수 있는 것, 형광펜(.marker)은 오늘의 문장 하나에만 쓴다.
@@ -64,58 +64,42 @@ struct NoteQuoteRow: View {
     }
 }
 
-/// 차례 한 줄: 책 이름 …… 문장 수.
-private struct ContentsRow: View {
+/// 서재의 책 한 권: 표지, 이름, 문장 수. 그림자와 장식 아이콘은 없다.
+private struct NoteCoverCell: View {
     let book: Book
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
-        HStack(alignment: .firstTextBaseline, spacing: 8) {
-            VStack(alignment: .leading, spacing: 3) {
-                Text(book.title)
-                    .font(.sentence())
-                    .naturalDirection(of: book.title)
-                if !book.author.isEmpty {
-                    Text(book.author)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .naturalDirection(of: book.author)
+        VStack(alignment: .leading, spacing: 6) {
+            ThumbnailImage(data: book.coverImageData, id: book.persistentModelID, maxPixel: 154 * 3) {
+                ZStack {
+                    Color.accentColor
+                    Text(book.title.prefix(12))
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(Color.onPencil)
+                        .multilineTextAlignment(.center)
+                        .padding(6)
                 }
             }
-            .layoutPriority(1)
-            if dynamicTypeSize.isAccessibilitySize {
-                Spacer(minLength: 0)
-            } else {
-                Leader()
-            }
+            .frame(width: 110, height: 154)
+            .clipShape(RoundedRectangle(cornerRadius: 6))
+
+            Text(book.title)
+                .font(.caption.weight(.medium))
+                .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
+                .naturalDirection(of: book.title)
             Text(book.quoteCount, format: .number)
-                .font(.callout.monospacedDigit())
+                .font(.caption2.monospacedDigit())
                 .foregroundStyle(.secondary)
         }
-        .padding(.vertical, 6)
+        .frame(width: 110, alignment: .leading)
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(book.title + ", " + String(localized: "스크랩 \(book.quoteCount)개"))
     }
 }
 
-/// 차례의 점선. 글자 밑선에 맞춰 선다.
-private struct Leader: View {
-    var body: some View {
-        GeometryReader { proxy in
-            Path { path in
-                path.move(to: CGPoint(x: 1, y: proxy.size.height - 1))
-                path.addLine(to: CGPoint(x: proxy.size.width - 1, y: proxy.size.height - 1))
-            }
-            .stroke(.tertiary, style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [0.1, 5]))
-        }
-        .frame(minWidth: 24, maxWidth: .infinity)
-        .frame(height: 3)
-        .accessibilityHidden(true)
-    }
-}
-
-// MARK: - 서재 (차례)
+// MARK: - 서재 (표지)
 
 struct NoteLibraryView: View {
     @Query(sort: \Book.createdAt, order: .reverse) private var books: [Book]
@@ -136,23 +120,28 @@ struct NoteLibraryView: View {
                         .scrollBounceBehavior(.basedOnSize)
                     }
                 } else {
-                    List(books) { book in
-                        if picksIntoPane, let foldPick {
-                            Button {
-                                foldPick.book = book
-                            } label: {
-                                ContentsRow(book: book)
-                            }
-                            .buttonStyle(.plain)
-                            .listRowBackground(foldPick.book == book ? Color.accentColor.opacity(0.14) : nil)
-                            .accessibilityAddTraits(foldPick.book == book ? .isSelected : [])
-                        } else {
-                            NavigationLink(value: book) {
-                                ContentsRow(book: book)
+                    // 서재는 표지로 고른다. 책장에 꽂힌 책을 찾듯 색과 그림으로 알아본다.
+                    ScrollView {
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 110), spacing: 16)], spacing: 20) {
+                            ForEach(books) { book in
+                                if picksIntoPane, let foldPick {
+                                    Button {
+                                        foldPick.book = book
+                                    } label: {
+                                        NoteCoverCell(book: book)
+                                    }
+                                    .buttonStyle(.plain)
+                                    .foldPicked(foldPick.book == book)
+                                } else {
+                                    NavigationLink(value: book) {
+                                        NoteCoverCell(book: book)
+                                    }
+                                    .buttonStyle(.plain)
+                                }
                             }
                         }
+                        .padding()
                     }
-                    .listStyle(.plain)
                 }
             }
             .navigationTitle("서재")
