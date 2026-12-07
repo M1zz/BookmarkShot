@@ -8,12 +8,18 @@
 //  - "밑줄에서 ○○ 스캔해줘": 그 책의 페이지 스캔 화면을 바로 연다.
 //  - "밑줄 오늘의 문장": Siri 가 문장 하나를 읽어 준다.
 //  - "밑줄에서 문장 찾아줘": 단어로 찾은 문장들을 보여 준다.
+//  - "밑줄에서 ○○ 문장 보여줘": 그 책에 밑줄 친 문장들을 돌려준다.
+//
+//  문장 · 책은 글(Transferable)로도 넘어가서, 단축어에서 메모 · 메시지 같은 다른 앱으로 그대로 이어진다.
+//  Apple Intelligence 의 books 스키마는 전자책을 '읽는' 앱(책 열기 · 쪽 넘기기 · 글자 크기)용이라
+//  종이책 문장을 모으는 이 앱에는 맞지 않아 쓰지 않는다.
 //
 //  SwiftData 모델은 고유 문자열 id 가 없어 PersistentIdentifier 를 문자열로 바꿔 쓴다.
 //
 
 import AppIntents
 import CoreSpotlight
+import CoreTransferable
 import Foundation
 import SwiftData
 
@@ -52,19 +58,31 @@ struct QuoteEntity: AppEntity {
     static let defaultQuery = QuoteQuery()
 
     let id: String
-    let text: String
-    let bookTitle: String
-    let author: String
+    @Property(title: LocalizedStringResource("문장", comment: "Shortcuts: the sentence text of an underlined quote"))
+    var text: String
+    @Property(title: LocalizedStringResource("책 제목", comment: "Shortcuts: title of the book a quote comes from"))
+    var bookTitle: String
+    @Property(title: LocalizedStringResource("저자", comment: "Shortcuts: author of the book"))
+    var author: String
 
     var displayRepresentation: DisplayRepresentation {
         DisplayRepresentation(title: "\(String(text.prefix(80)))", subtitle: "\(bookTitle)")
     }
+
+    /// 다른 앱으로 넘길 때의 글: "문장 — 책 이름" (Quote.citation 과 같은 꼴)
+    var citation: String { bookTitle.isEmpty ? text : "\(text) — \(bookTitle)" }
 
     init(_ quote: Quote) {
         id = quote.persistentModelID.intentID
         text = quote.text
         bookTitle = quote.book?.title ?? ""
         author = quote.book?.author ?? ""
+    }
+}
+
+extension QuoteEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: \.citation)
     }
 }
 
@@ -108,8 +126,10 @@ struct BookEntity: AppEntity {
     static let defaultQuery = BookQuery()
 
     let id: String
-    let title: String
-    let author: String
+    @Property(title: LocalizedStringResource("책 제목", comment: "Shortcuts: title of the book a quote comes from"))
+    var title: String
+    @Property(title: LocalizedStringResource("저자", comment: "Shortcuts: author of the book"))
+    var author: String
 
     var displayRepresentation: DisplayRepresentation {
         DisplayRepresentation(title: "\(title)", subtitle: "\(author)")
@@ -119,6 +139,21 @@ struct BookEntity: AppEntity {
         id = book.persistentModelID.intentID
         title = book.title
         author = book.author
+    }
+}
+
+extension BookEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: { $0.author.isEmpty ? $0.title : "\($0.title) — \($0.author)" })
+    }
+}
+
+@available(iOS 18.0, *)
+extension BookEntity: IndexedEntity {
+    var attributeSet: CSSearchableItemAttributeSet {
+        let set = defaultAttributeSet
+        set.keywords = [author].filter { !$0.isEmpty }
+        return set
     }
 }
 
@@ -213,6 +248,33 @@ struct FindQuotesIntent: AppIntent {
     }
 }
 
+/// 그 책에 밑줄 친 문장들을 돌려준다. 단축어에서 메모 · 메시지로 이어 쓰기 좋다.
+struct BookQuotesIntent: AppIntent {
+    static let title = LocalizedStringResource("책의 문장", comment: "Siri: list the sentences underlined in one book")
+    static let description = IntentDescription(
+        LocalizedStringResource("고른 책에서 밑줄 친 문장들을 알려 줍니다.", comment: "Siri: book quotes description")
+    )
+
+    @Parameter(title: LocalizedStringResource("책", comment: "Siri: book parameter"),
+               description: LocalizedStringResource("문장을 볼 책", comment: "Siri: book parameter description for listing quotes"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("어느 책의 문장을 볼까요?", comment: "Siri: ask which book to list quotes from")))
+    var book: BookEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$book)의 문장")
+    }
+
+    @Dependency private var container: ModelContainer
+
+    func perform() async throws -> some IntentResult & ReturnsValue<[QuoteEntity]> & ProvidesDialog {
+        let quotes = BookmarkShotLibrary.quotes(of: book.id, in: container)
+        let dialog = quotes.isEmpty
+            ? IntentDialog(LocalizedStringResource("‘\(book.title)’에는 아직 밑줄 친 문장이 없어요.", comment: "Siri: the book has no quotes. Argument is the book title"))
+            : IntentDialog(LocalizedStringResource("‘\(book.title)’에서 밑줄 친 문장 \(quotes.count)개예요.", comment: "Siri: quotes in a book. Arguments: book title, count"))
+        return .result(value: quotes, dialog: dialog)
+    }
+}
+
 /// 문장을 연다. Spotlight · Siri 결과를 누르면 여기로 온다.
 struct OpenQuoteIntent: OpenIntent {
     static let title = LocalizedStringResource("문장 열기", comment: "Siri/Spotlight: open a saved sentence")
@@ -265,6 +327,16 @@ struct BookmarkShotShortcuts: AppShortcutsProvider {
             shortTitle: "Find Quotes",
             systemImageName: "text.magnifyingglass"
         )
+        AppShortcut(
+            intent: BookQuotesIntent(),
+            phrases: [
+                "Show quotes from \(\.$book) in \(.applicationName)",
+                "What did I underline in \(\.$book) with \(.applicationName)",
+                "Show quotes from a book in \(.applicationName)"
+            ],
+            shortTitle: "Quotes from a Book",
+            systemImageName: "books.vertical"
+        )
     }
 }
 
@@ -275,6 +347,13 @@ enum BookmarkShotLibrary {
     static func quotes(in container: ModelContainer) -> [Quote] {
         let descriptor = FetchDescriptor<Quote>(sortBy: [SortDescriptor(\.createdAt, order: .reverse)])
         return (try? ModelContext(container).fetch(descriptor)) ?? []
+    }
+
+    /// 한 책에 밑줄 친 문장들, 최근 것부터. 빈 문장은 뺀다.
+    static func quotes(of bookID: String, in container: ModelContainer) -> [QuoteEntity] {
+        guard let id = PersistentIdentifier(intentID: bookID),
+              let book = ModelContext(container).model(for: id) as? Book else { return [] }
+        return book.sortedQuotes.filter { !$0.text.isEmpty }.map(QuoteEntity.init)
     }
 
     /// 문장 · 메모 · 책 제목 · 저자에서 찾는다(대소문자 · 악센트 무시).
@@ -293,8 +372,12 @@ enum BookmarkShotLibrary {
     static func reindex(_ container: ModelContainer) async {
         guard #available(iOS 18.0, *) else { return }
         let entities = quotes(in: container).filter { !$0.text.isEmpty }.map(QuoteEntity.init)
+        let books = ((try? ModelContext(container).fetch(FetchDescriptor<Book>())) ?? [])
+            .filter { !$0.title.isEmpty }.map(BookEntity.init)
         let index = CSSearchableIndex.default()
         try? await index.deleteAppEntities(ofType: QuoteEntity.self)
         try? await index.indexAppEntities(entities)
+        try? await index.deleteAppEntities(ofType: BookEntity.self)
+        try? await index.indexAppEntities(books)
     }
 }
