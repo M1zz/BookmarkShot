@@ -113,11 +113,10 @@ struct BookCoverCell: View {
         VStack(alignment: .leading, spacing: 6) {
             ThumbnailImage(data: book.coverImageData, id: book.persistentModelID, maxPixel: 154 * 3) {
                     ZStack {
-                        LinearGradient(colors: [.orange.opacity(0.7), .yellow.opacity(0.5)],
-                                       startPoint: .topLeading, endPoint: .bottomTrailing)
+                        Color.accentColor
                         Text(book.title.prefix(12))
                             .font(.caption.weight(.semibold))
-                            .foregroundStyle(.white)
+                            .foregroundStyle(Color.onPencil)
                             .multilineTextAlignment(.center)
                             .padding(6)
                     }

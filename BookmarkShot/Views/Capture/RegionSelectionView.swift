@@ -30,7 +30,7 @@ struct RegionSelectionView: View {
                     var outside = Path(CGRect(origin: .zero, size: size))
                     outside.addPath(quad)
                     context.fill(outside, with: .color(.black.opacity(0.5)), style: FillStyle(eoFill: true))
-                    context.stroke(quad, with: .color(.yellow), lineWidth: 2)
+                    context.stroke(quad, with: .color(Color.marker), lineWidth: 2)
                 }
                 .allowsHitTesting(false)
 
@@ -52,7 +52,7 @@ struct RegionSelectionView: View {
         let position = point(corners[keyPath: keyPath], fitted: fitted)
         return Circle()
             .fill(Color.white)
-            .overlay(Circle().stroke(Color.yellow, lineWidth: 2))
+            .overlay(Circle().stroke(Color.marker, lineWidth: 2))
             .frame(width: handleSize, height: handleSize)
             .contentShape(Rectangle().inset(by: -handleSize))
             .position(position)

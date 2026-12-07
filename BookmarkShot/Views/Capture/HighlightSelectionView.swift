@@ -53,7 +53,7 @@ struct HighlightSelectionView: View {
                                 .insetBy(dx: -3, dy: -2)
                             context.fill(
                                 Path(roundedRect: rect, cornerRadius: 4),
-                                with: .color(.yellow.opacity(0.45))
+                                with: .color(Color.marker.opacity(0.45))
                             )
                         }
                         if strokePoints.count > 1 {
@@ -64,7 +64,7 @@ struct HighlightSelectionView: View {
                             }
                             context.stroke(
                                 path,
-                                with: .color(eraseMode ? .red.opacity(0.35) : .orange.opacity(0.35)),
+                                with: .color(eraseMode ? .red.opacity(0.35) : Color.accentColor.opacity(0.35)),
                                 style: StrokeStyle(lineWidth: 24 / scale, lineCap: .round, lineJoin: .round)
                             )
                         }

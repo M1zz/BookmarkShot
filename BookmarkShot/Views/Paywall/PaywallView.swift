@@ -41,7 +41,7 @@ struct PaywallView: View {
                     PlanComparisonTable()
                     if let message = purchases.failureMessage, !purchases.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color.redPen)
                     }
                     legal
                 }

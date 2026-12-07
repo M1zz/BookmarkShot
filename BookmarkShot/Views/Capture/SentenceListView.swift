@@ -42,7 +42,7 @@ struct SentenceListView: View {
                 }
                 .padding(.vertical, 4)
             }
-            .listRowBackground(isOn ? Color.yellow.opacity(0.18) : nil)
+            .listRowBackground(isOn ? Color.marker.opacity(0.18) : nil)
             .accessibilityAddTraits(isOn ? .isSelected : [])
             .accessibilityHint(Text("두 번 탭하면 밑줄을 긋거나 지웁니다."))
         }

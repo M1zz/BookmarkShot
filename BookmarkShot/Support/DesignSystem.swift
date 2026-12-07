@@ -23,6 +23,11 @@ enum Theme {
     static let ink = Color(red: 0.10, green: 0.16, blue: 0.26)
 }
 
+// MARK: - 색
+// Assets 의 colorset(라이트 · 다크 · 고대비 네 모양)을 Xcode 가 만든 이름으로 쓴다:
+// 연필 = AccentColor(앱 강조색), .onPencil(연필색 바탕 위 글자), .marker(형광펜 칠 — 글자 색 아님),
+// .redPen(빨간 교정펜 — 경고 글자), .sage(완료 표시). 글자 색은 모두 바탕 대비 4.5:1, 고대비 7:1 이상.
+
 // MARK: - Button Styles
 
 /// 채워진 강조 버튼(주 행동). 넓게 펴지는 pill 형태 + 눌림 피드백.
@@ -34,7 +39,7 @@ struct BrandPrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.headline)
-            .foregroundStyle(.white)
+            .foregroundStyle(Color.onPencil)
             .frame(maxWidth: .infinity)
             .padding(.vertical, Theme.buttonVPadding)
             .background(

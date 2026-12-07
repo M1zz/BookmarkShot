@@ -57,7 +57,7 @@ struct TagChips: View {
                         .padding(.horizontal, 10)
                         .padding(.vertical, 5)
                         .background(isOn ? Color.accentColor : Color.accentColor.opacity(0.12), in: Capsule())
-                        .foregroundStyle(isOn ? Color.white : Color.accentColor)
+                        .foregroundStyle(isOn ? Color.onPencil : Color.accentColor)
                 }
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(isOn ? .isSelected : [])

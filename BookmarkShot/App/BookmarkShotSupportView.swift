@@ -65,7 +65,7 @@ struct BookmarkShotSupportView: View {
                 Label {
                     Text(String(localized: "\(BookmarkShotTier.pro.title) 사용 중"))
                 } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.green)
+                    Image(systemName: "checkmark.seal.fill").foregroundStyle(Color.sage)
                 }
             } else {
                 Button {
