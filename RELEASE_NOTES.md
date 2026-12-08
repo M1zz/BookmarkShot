@@ -1,5 +1,207 @@
 # 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+처음 열면 예시 페이지에 직접 밑줄을 그어 봐요
+Siri와 단축어로 책의 문장을 꺼낼 수 있어요
+들려주기와 밑줄 긋기가 더 가볍게 움직여요
+색이 더 또렷해져 읽기 편해졌어요
+설정에서 새 화면 짜임을 미리 써 볼 수 있어요
+
+### 앱스토어 (English)
+
+New first-run guide: underline a page
+Get quotes from a book with Siri
+Read aloud and underlining feel lighter
+Clearer colors that are easier to read
+Try the new layout early in Settings
+
+### 앱스토어 (en-GB)
+
+New first-run guide: underline a page
+Get quotes from a book with Siri
+Read aloud and underlining feel lighter
+Clearer colours that are easier to read
+Try the new layout early in Settings
+
+### 앱스토어 (简体中文)
+
+首次打开时可在示例书页上亲手划线
+用 Siri 和快捷指令取出书中的句子
+朗读和划线更流畅
+颜色更清晰，读起来更舒服
+可在设置中抢先体验新版界面
+
+### 앱스토어 (繁體中文)
+
+首次開啟時可在範例書頁上親手劃線
+用 Siri 和捷徑取出書中的句子
+朗讀和劃線更順暢
+顏色更清晰，讀起來更舒服
+可在設定中搶先體驗新版介面
+
+### 앱스토어 (日本語)
+
+初回起動時に見本ページで線を引いて試せます
+Siriとショートカットで本の一文を呼び出せます
+読み上げと線引きが軽快になりました
+色がはっきりして読みやすくなりました
+設定で新しいレイアウトを先に試せます
+
+### 앱스토어 (Русский)
+
+Новое знакомство: подчеркните строку
+Цитаты из книги — через Siri и Команды
+Озвучка и выделение работают плавнее
+Цвета стали чётче и удобнее для чтения
+Новый макет можно включить в Настройках
+
+### 앱스토어 (Español)
+
+Guía inicial: subraya una página
+Pide citas de un libro con Siri
+Lectura en voz alta más fluida
+Colores más nítidos y fáciles de leer
+Prueba el nuevo diseño desde Ajustes
+
+### 앱스토어 (Deutsch)
+
+Neu beim Start: Probeseite markieren
+Zitate eines Buchs mit Siri abrufen
+Vorlesen und Markieren laufen flüssiger
+Klarere Farben, besser lesbar
+Neues Layout in Einstellungen testen
+
+### 앱스토어 (Français)
+
+Premier lancement : surlignez un exemple
+Les citations d’un livre avec Siri
+Lecture à voix haute plus fluide
+Des couleurs plus nettes et lisibles
+Testez la nouvelle présentation
+
+### 앱스토어 (Italiano)
+
+Primo avvio: evidenzia una pagina
+Le citazioni di un libro con Siri
+Lettura ed evidenziazione più fluide
+Colori più nitidi e facili da leggere
+Prova il nuovo layout dalle Impostazioni
+
+### 앱스토어 (pt-BR)
+
+Guia inicial: grife uma página
+Peça citações de um livro com a Siri
+Leitura em voz alta e grifo mais leves
+Cores mais nítidas e fáceis de ler
+Teste o novo layout nos Ajustes
+
+### 앱스토어 (ไทย)
+
+เปิดครั้งแรกได้ลองขีดเส้นบนหน้าตัวอย่าง
+เรียกประโยคจากหนังสือด้วย Siri
+อ่านออกเสียงและขีดเส้นได้ลื่นขึ้น
+สีคมชัดขึ้น อ่านสบายตากว่าเดิม
+ลองหน้าตาใหม่ก่อนใครได้ในการตั้งค่า
+
+### 앱스토어 (Tiếng Việt)
+
+Lần đầu mở: thử gạch chân trên trang mẫu
+Lấy câu trong sách bằng Siri
+Đọc to và gạch chân mượt hơn
+Màu sắc rõ hơn, dễ đọc hơn
+Dùng thử bố cục mới trong Cài đặt
+
+### 앱스토어 (Čeština)
+
+Při prvním spuštění si zkuste podtržení
+Citáty z knihy získáte přes Siri
+Předčítání a podtrhávání běží plynuleji
+Jasnější a lépe čitelné barvy
+Nové rozvržení vyzkoušejte v Nastavení
+
+### 앱스토어 (Dansk)
+
+Første gang: prøv at understrege en side
+Hent citater fra en bog med Siri
+Oplæsning og markering kører lettere
+Tydeligere farver, der er nemme at læse
+Prøv det nye layout i Indstillinger
+
+### 앱스토어 (Ελληνικά)
+
+Πρώτο άνοιγμα: υπογραμμίστε ένα δείγμα
+Αποσπάσματα βιβλίου μέσω Siri
+Πιο ομαλή εκφώνηση και υπογράμμιση
+Πιο καθαρά και ευανάγνωστα χρώματα
+Δοκιμάστε τη νέα διάταξη στις Ρυθμίσεις
+
+### 앱스토어 (Suomi)
+
+Uusi aloitus: kokeile alleviivausta
+Hae kirjan lainauksia Sirillä
+Ääneen luku ja alleviivaus sujuvammin
+Selkeämmät, helpommin luettavat värit
+Kokeile uutta asettelua Asetuksissa
+
+### 앱스토어 (Indonesia)
+
+Panduan awal: coba garisi halaman contoh
+Ambil kutipan buku lewat Siri
+Baca nyaring dan menggaris lebih ringan
+Warna lebih jelas dan nyaman dibaca
+Coba tata letak baru lewat Pengaturan
+
+### 앱스토어 (Norsk bokmål)
+
+Første gang: prøv å understreke en side
+Hent sitater fra en bok med Siri
+Opplesing og markering går lettere
+Tydeligere farger som er lettere å lese
+Prøv det nye oppsettet i Innstillinger
+
+### 앱스토어 (Nederlands)
+
+Eerste keer: onderstreep een voorbeeld
+Haal citaten uit een boek met Siri
+Voorlezen en onderstrepen gaan soepeler
+Duidelijkere kleuren, prettiger te lezen
+Test de nieuwe indeling in Instellingen
+
+### 앱스토어 (Polski)
+
+Pierwsze uruchomienie: zakreśl przykład
+Cytaty z książki przez Siri
+Czytanie na głos i zakreślanie płynniej
+Wyraźniejsze, czytelniejsze kolory
+Wypróbuj nowy układ w Ustawieniach
+
+### 앱스토어 (Svenska)
+
+Ny start: prova att stryka under en sida
+Hämta citat ur en bok med Siri
+Uppläsning och markering går lättare
+Tydligare färger som är lättare att läsa
+Testa den nya layouten i Inställningar
+
+### 앱스토어 (Türkçe)
+
+İlk açılışta örnek sayfayı çizin
+Bir kitabın alıntılarını Siri ile alın
+Sesli okuma ve altını çizme daha akıcı
+Daha net, okuması kolay renkler
+Yeni düzeni Ayarlar’dan deneyin
+
+### 앱스토어 (아랍어)
+
+عند أول فتح: جرّب التظليل على صفحة
+اطلب اقتباسات كتاب عبر Siri
+القراءة بصوت عالٍ والتظليل أكثر سلاسة
+ألوان أوضح وأسهل للقراءة
+جرّب التخطيط الجديد من الإعدادات
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
