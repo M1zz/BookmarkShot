@@ -7,12 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A718B499534ADFBDE51AD73 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 929948FEE2CDF17F9C1D3B8C /* Foundation.framework */; };
 		8AF521ECC3FE151338E35A3B /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = B5194140F15646A5A6E9827D /* LeeoKit */; };
 		BB00000200000000000000B1 /* BookmarkShotWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000001 /* BookmarkShotWidgetExtension.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C4B984D0C7A1D675114521CB /* BookmarkShotSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717942051C584BE6A3F58FAA /* BookmarkShotSpec.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		BA084361FA2E98E9B3E5A15A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA000001000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000010000000000000005;
+			remoteInfo = BookmarkShot;
+		};
 		BB00000200000000000000B3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = AA000001000000000000000A /* Project object */;
@@ -37,7 +45,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0CD548BABCB394F8E9BF880C /* BookmarkShotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BookmarkShotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		717942051C584BE6A3F58FAA /* BookmarkShotSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BookmarkShotSpec.swift; path = BookmarkShot/App/BookmarkShotSpec.swift; sourceTree = "<group>"; };
+		929948FEE2CDF17F9C1D3B8C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		AA0000010000000000000004 /* BookmarkShot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BookmarkShot.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB0000020000000000000001 /* BookmarkShotWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BookmarkShotWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -53,6 +63,13 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		043F2F57F56EE8E5956C0347 /* BookmarkShotUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = BookmarkShotUITests;
+			sourceTree = "<group>";
+		};
 		AA0000010000000000000001 /* BookmarkShot */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -71,6 +88,14 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		7D381E86401E8702F80C6C3F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A718B499534ADFBDE51AD73 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AA0000010000000000000008 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -89,6 +114,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A4610D1933EE37010D36DE43 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4895E1C57F6D7480879E8E8 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		AA0000010000000000000002 = {
 			isa = PBXGroup;
 			children = (
@@ -96,6 +129,8 @@
 				BB0000020000000000000002 /* BookmarkShotWidget */,
 				AA0000010000000000000003 /* Products */,
 				717942051C584BE6A3F58FAA /* BookmarkShotSpec.swift */,
+				A4610D1933EE37010D36DE43 /* Frameworks */,
+				043F2F57F56EE8E5956C0347 /* BookmarkShotUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -104,13 +139,43 @@
 			children = (
 				AA0000010000000000000004 /* BookmarkShot.app */,
 				BB0000020000000000000001 /* BookmarkShotWidgetExtension.appex */,
+				0CD548BABCB394F8E9BF880C /* BookmarkShotUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E4895E1C57F6D7480879E8E8 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				929948FEE2CDF17F9C1D3B8C /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5A0D7EFFD8E31D653739FC9D /* BookmarkShotUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4E4E583FAE98675535ED55E /* Build configuration list for PBXNativeTarget "BookmarkShotUITests" */;
+			buildPhases = (
+				9E7997D189B76532B543EA09 /* Sources */,
+				7D381E86401E8702F80C6C3F /* Frameworks */,
+				D154EB38833BBD0A48C0A84C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				78E4692C16B3B4238A0E6A42 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				043F2F57F56EE8E5956C0347 /* BookmarkShotUITests */,
+			);
+			name = BookmarkShotUITests;
+			productName = BookmarkShotUITests;
+			productReference = 0CD548BABCB394F8E9BF880C /* BookmarkShotUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		AA0000010000000000000005 /* BookmarkShot */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AA0000010000000000000006 /* Build configuration list for PBXNativeTarget "BookmarkShot" */;
@@ -216,6 +281,7 @@
 			targets = (
 				AA0000010000000000000005 /* BookmarkShot */,
 				BB0000020000000000000003 /* BookmarkShotWidgetExtension */,
+				5A0D7EFFD8E31D653739FC9D /* BookmarkShotUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -235,9 +301,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D154EB38833BBD0A48C0A84C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		9E7997D189B76532B543EA09 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AA0000010000000000000007 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -256,6 +336,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		78E4692C16B3B4238A0E6A42 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BookmarkShot;
+			target = AA0000010000000000000005 /* BookmarkShot */;
+			targetProxy = BA084361FA2E98E9B3E5A15A /* PBXContainerItemProxy */;
+		};
 		BB00000200000000000000B2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			platformFilter = ios;
@@ -265,6 +351,43 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		2F5259BEB9AACCD0A6035A2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BookmarkShot;
+			};
+			name = Debug;
+		};
+		5418F8A3C53E7F800035A3E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BookmarkShot;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		AA000001000000000000000C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -386,7 +509,6 @@
 		AA000001000000000000000F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = BookmarkShot/BookmarkShot.entitlements;
@@ -398,6 +520,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "밑줄";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_NSCameraUsageDescription = "책 표지와 페이지를 촬영해 문장을 추출하기 위해 카메라를 사용합니다.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "이미 찍어둔 책 사진에서 문장을 추출하기 위해 사진 보관함에 접근합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -406,7 +530,6 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -432,7 +555,6 @@
 		AA0000010000000000000010 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = BookmarkShot/BookmarkShot.entitlements;
@@ -444,6 +566,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "밑줄";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_NSCameraUsageDescription = "책 표지와 페이지를 촬영해 문장을 추출하기 위해 카메라를 사용합니다.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "이미 찍어둔 책 사진에서 문장을 추출하기 위해 사진 보관함에 접근합니다.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -452,7 +576,6 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -554,6 +677,15 @@
 			buildConfigurations = (
 				BB0000020000000000000008 /* Debug */,
 				BB0000020000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4E4E583FAE98675535ED55E /* Build configuration list for PBXNativeTarget "BookmarkShotUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5418F8A3C53E7F800035A3E4 /* Release */,
+				2F5259BEB9AACCD0A6035A2E /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
