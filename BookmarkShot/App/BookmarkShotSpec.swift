@@ -45,6 +45,18 @@ enum BookmarkShotSpec: LeeoAppSpec {
             // 위젯과 함께 쓰는 통. 권한 캐시가 여기 적힌다.
             cacheSuiteName: SharedQuoteStore.appGroupID,
             // 개발자 응원하기(팁) — 소모성 셋. 기능을 열지 않는다.
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (BookmarkShotEntitlement.giftPlusMonthlyID, BookmarkShotEntitlement.plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (BookmarkShotEntitlement.giftPlusYearlyID, BookmarkShotEntitlement.plusYearlyID, "Plus", .year),
+                (BookmarkShotEntitlement.giftProMonthlyID, BookmarkShotEntitlement.proMonthlyID, "Pro", .month),
+                (BookmarkShotEntitlement.giftProYearlyID, BookmarkShotEntitlement.proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: BookmarkShotEntitlement.tipProductIDs)))
 
     /// 게이트 열쇠말. `BookmarkShotFeature` 의 rawValue 와 같다.
