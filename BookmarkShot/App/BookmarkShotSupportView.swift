@@ -35,11 +35,6 @@ struct BookmarkShotSupportView: View {
                     // 앞으로 만들 기능 — 원본은 BookmarkShotRoadmap.swift
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<BookmarkShotSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있을 때만 선다. 아무것도 열지 않는다.
-                    LeeoTipJarLink<BookmarkShotSpec>(tipJar: purchases.tipJar)
-                    if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: purchases.store.gifts)
-                    }
                 } header: {
                     Text("지원")
                 }
@@ -60,8 +55,9 @@ struct BookmarkShotSupportView: View {
         }
     }
 
-    // MARK: - 밑줄 Plus · Pro
+    // MARK: - 요금제와 응원 (밑줄 Plus · Pro)
 
+    /// 요금제 · 응원 · 선물을 설정 맨 위 한 칸에. 복원은 칸 끝에 둔다.
     private var plansSection: some View {
         Section {
             if purchases.tier == .pro {
@@ -89,10 +85,17 @@ struct BookmarkShotSupportView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            // 개발자 응원하기 - 판매 중인 팁이 있을 때만 선다. 아무것도 열지 않는다.
+            LeeoTipJarLink<BookmarkShotSpec>(tipJar: purchases.tipJar)
+            if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: purchases.store.gifts)
+            }
             Button("구매 복원") {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)
