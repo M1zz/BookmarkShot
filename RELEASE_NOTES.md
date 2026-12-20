@@ -1,5 +1,132 @@
 # 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+즐겨찾기와 모음을 고치고 바로 꺼도 그대로 남아요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+Favorites and collections stick even if you quit at once
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Favorites and collections stick even if you quit at once
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+修改收藏和合集后马上关闭也会保留
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+修改收藏和合集後馬上關閉也會保留
+整體更穩定、更流暢
+
+### App Store (ja)
+
+お気に入りやまとめを直してすぐ閉じても残ります
+全体の安定性と動きを改善しました
+
+### App Store (ru)
+
+Избранное и подборки сохраняются даже при быстром выходе
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Favoritos y colecciones se guardan aunque cierres ya
+Más estable y fluida en general
+
+### App Store (de)
+
+Favoriten und Sammlungen bleiben auch beim schnellen Beenden
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Favoris et collections gardés même si vous quittez vite
+Plus stable et plus fluide
+
+### App Store (it)
+
+Preferiti e raccolte restano anche se chiudi subito
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Favoritos e coleções ficam mesmo se fechar logo
+Mais estável e fluido no geral
+
+### App Store (th)
+
+รายการโปรดและคอลเลกชันยังอยู่แม้ปิดแอปทันที
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Mục yêu thích và bộ sưu tập vẫn còn dù đóng ngay
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Oblíbené a sbírky zůstanou i po rychlém zavření
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Favoritter og samlinger gemmes selv om du lukker straks
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Αγαπημένα και συλλογές μένουν ακόμη κι αν κλείσετε αμέσως
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Suosikit ja kokoelmat säilyvät, vaikka suljet heti
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Favorit dan koleksi tersimpan meski langsung ditutup
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Favoritter og samlinger lagres selv om du lukker straks
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Favorieten en collecties blijven, ook bij snel sluiten
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Ulubione i kolekcje zostają nawet po szybkim zamknięciu
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Favoriter och samlingar sparas även om du stänger direkt
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Favoriler ve koleksiyonlar hemen kapatsanız da kalır
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+تبقى المفضلة والمجموعات حتى لو أغلقت التطبيق فورًا
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)
