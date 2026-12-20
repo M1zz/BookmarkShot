@@ -32,27 +32,27 @@ Smoother and more reliable overall
 お気に入りやまとめを直してすぐ閉じても残ります
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Избранное и подборки сохраняются даже при быстром выходе
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Favoritos y colecciones se guardan aunque cierres ya
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Favoriten und Sammlungen bleiben auch beim schnellen Beenden
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Favoris et collections gardés même si vous quittez vite
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Preferiti e raccolte restano anche se chiudi subito
 Più stabile e fluida in generale
@@ -62,67 +62,67 @@ Più stabile e fluida in generale
 Favoritos e coleções ficam mesmo se fechar logo
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 รายการโปรดและคอลเลกชันยังอยู่แม้ปิดแอปทันที
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Mục yêu thích và bộ sưu tập vẫn còn dù đóng ngay
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Oblíbené a sbírky zůstanou i po rychlém zavření
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Favoritter og samlinger gemmes selv om du lukker straks
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Αγαπημένα και συλλογές μένουν ακόμη κι αν κλείσετε αμέσως
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Suosikit ja kokoelmat säilyvät, vaikka suljet heti
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Favorit dan koleksi tersimpan meski langsung ditutup
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Favoritter og samlinger lagres selv om du lukker straks
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Favorieten en collecties blijven, ook bij snel sluiten
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Ulubione i kolekcje zostają nawet po szybkim zamknięciu
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Favoriter och samlingar sparas även om du stänger direkt
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Favoriler ve koleksiyonlar hemen kapatsanız da kalır
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 تبقى المفضلة والمجموعات حتى لو أغلقت التطبيق فورًا
 أداء أكثر استقرارًا وسلاسة
