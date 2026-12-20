@@ -34,6 +34,12 @@ final class Quote {
         self.createdAt = Date()
     }
 
+    /// 빈도를 바꾸고 그 자리에서 저장한다. 자동 저장을 기다리면 앱이 먼저 꺼질 때 '보통' 으로 돌아간다.
+    func setReviewBias(_ bias: Int) {
+        reviewBias = bias
+        try? modelContext?.save()
+    }
+
     /// 글쓰기 앱 · 노트로 끌어다 놓을 때의 글: "문장 — 책 이름"
     var citation: String {
         guard let title = book?.title, !title.isEmpty else { return text }

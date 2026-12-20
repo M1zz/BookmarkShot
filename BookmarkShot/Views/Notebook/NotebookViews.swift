@@ -566,7 +566,7 @@ struct NoteDailyView: View {
     /// 가끔 쓰는 것: 만나는 빈도 · 모음 안에서만 만나기 · 올해의 문장.
     private func more(_ quote: Quote) -> some View {
         Menu {
-            Picker(selection: Binding(get: { quote.reviewBias }, set: { quote.reviewBias = $0 })) {
+            Picker(selection: Binding(get: { quote.reviewBias }, set: { quote.setReviewBias($0) })) {
                 Text("더 자주").tag(1)
                 Text("보통").tag(0)
                 Text("덜 자주").tag(-1)

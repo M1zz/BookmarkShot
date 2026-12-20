@@ -169,7 +169,7 @@ struct DailyReviewView: View {
                     SpeakButton(text: quote.note.isEmpty ? quote.text : quote.text + "\n\n" + quote.note)
                         .buttonStyle(.bordered)
                     // 이 문장을 얼마나 자주 다시 만날까 (→ ReviewPicker)
-                    Picker(selection: Binding(get: { quote.reviewBias }, set: { quote.reviewBias = $0 })) {
+                    Picker(selection: Binding(get: { quote.reviewBias }, set: { quote.setReviewBias($0) })) {
                         Text("더 자주").tag(1)
                         Text("보통").tag(0)
                         Text("덜 자주").tag(-1)

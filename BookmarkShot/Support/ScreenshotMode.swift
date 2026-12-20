@@ -47,10 +47,13 @@ enum ScreenshotMode {
     }
 
     static let seedURL: URL? = argument("-ScreenshotSeed").map { URL(fileURLWithPath: $0) }
+    /// 다시 켜도 남는지 보는 시험용. 주면 데모 서재를 메모리 대신 이 파일에 둔다 (-ScreenshotStore <경로>).
+    static let storeURL: URL? = argument("-ScreenshotStore").map { URL(fileURLWithPath: $0) }
     static let scene: Scene? = argument("-ScreenshotScene").flatMap(Scene.init(rawValue:))
     static let seed: Seed? = seedURL.flatMap { try? JSONDecoder().decode(Seed.self, from: Data(contentsOf: $0)) }
     #else
     static let seedURL: URL? = nil
+    static let storeURL: URL? = nil
     static let scene: Scene? = nil
     static let seed: Seed? = nil
     #endif
@@ -89,7 +92,7 @@ enum ScreenshotMode {
 
     /// 메모리 저장소에 데모 서재를 채운다.
     static func populate(_ context: ModelContext) {
-        guard let seed else { return }
+        guard let seed, (try? context.fetchCount(FetchDescriptor<Book>())) == 0 else { return }
         UserDefaults.standard.set(0, forKey: "highlightHintShownCount")
         let now = Date()
         // 책은 서재에서 첫 책이 맨 앞(최신)에 오도록 만든 시각을 1분씩 당긴다

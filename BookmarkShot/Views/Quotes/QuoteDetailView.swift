@@ -141,6 +141,8 @@ struct QuoteDetailView: View {
                 pageLabel: quote.pageLabel
             )
         }
+        .onChange(of: quote.isFavorite) { try? modelContext.save() }
+        .onChange(of: quote.tags) { try? modelContext.save() }
         .onDisappear {
             try? modelContext.save()
         }
