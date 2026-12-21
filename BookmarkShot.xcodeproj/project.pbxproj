@@ -514,7 +514,7 @@
 				CODE_SIGN_ENTITLEMENTS = BookmarkShot/BookmarkShot.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "BookmarkShot/BookmarkShot-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
@@ -539,7 +539,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 2026.51.1;
+				MARKETING_VERSION = 2026.52.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -560,7 +560,7 @@
 				CODE_SIGN_ENTITLEMENTS = BookmarkShot/BookmarkShot.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "BookmarkShot/BookmarkShot-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
@@ -585,7 +585,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 2026.51.1;
+				MARKETING_VERSION = 2026.52.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -603,7 +603,7 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = BookmarkShotWidget/BookmarkShotWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BookmarkShotWidget/Info.plist;
@@ -614,7 +614,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.51.1;
+				MARKETING_VERSION = 2026.52.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -629,7 +629,7 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = BookmarkShotWidget/BookmarkShotWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 14;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BookmarkShotWidget/Info.plist;
@@ -640,7 +640,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.51.1;
+				MARKETING_VERSION = 2026.52.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.bookmarkshot.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
