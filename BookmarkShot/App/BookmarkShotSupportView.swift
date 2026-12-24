@@ -60,21 +60,29 @@ struct BookmarkShotSupportView: View {
     /// 요금제 · 응원 · 선물을 설정 맨 위 한 칸에. 복원은 칸 끝에 둔다.
     private var plansSection: some View {
         Section {
-            if purchases.tier == .pro {
-                Label {
-                    Text(String(localized: "\(BookmarkShotTier.pro.title) 사용 중"))
-                } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(Color.sage)
+            // 산 사람은 지금 요금제 줄을 눌러 내 회원 카드로 들어간다
+            if let plan = purchases.tier.plan {
+                LeeoPlanLink<BookmarkShotSpec>(plan) {
+                    Label {
+                        Text(String(localized: "\(purchases.tier.title) 사용 중"))
+                    } icon: {
+                        Image(systemName: "checkmark.seal.fill").foregroundStyle(Color.sage)
+                    }
+                } plans: {
+                    PaywallView()
                 }
-            } else {
+            }
+            if purchases.tier < .pro {
                 Button {
                     showsPaywall = true
                 } label: {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(purchases.tier == .plus ? BookmarkShotTier.pro.title : String(localized: "밑줄 Plus · Pro"))
                             .font(.body.weight(.semibold))
-                        Text(statusLine)
-                            .foregroundStyle(.secondary)
+                        if purchases.tier == .free {
+                            Text(statusLine)
+                                .foregroundStyle(.secondary)
+                        }
                     }
                 }
             }
@@ -85,8 +93,6 @@ struct BookmarkShotSupportView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<BookmarkShotSpec>()
             // 개발자 응원하기 - 판매 중인 팁이 있을 때만 선다. 아무것도 열지 않는다.
             LeeoTipJarLink<BookmarkShotSpec>(tipJar: purchases.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
@@ -108,9 +114,7 @@ struct BookmarkShotSupportView: View {
     /// 지금 칸을 한 줄로. 아직 App Store 에 묻는 중이면 '무료'라고 단정하지 않는다.
     private var statusLine: String {
         guard purchases.isKnown else { return String(localized: "확인 중…") }
-        return purchases.tier == .plus
-            ? String(localized: "\(BookmarkShotTier.plus.title) 사용 중")
-            : String(localized: "책 · 문장 무제한, iCloud 동기화")
+        return String(localized: "책 · 문장 무제한, iCloud 동기화")
     }
 
     // MARK: - iCloud 동기화 (Pro)

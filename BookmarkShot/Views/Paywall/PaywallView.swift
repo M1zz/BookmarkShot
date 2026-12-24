@@ -554,3 +554,35 @@ extension View {
         sheet(item: feature) { PaywallView(highlight: $0) }
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension BookmarkShotFeature {
+    /// 페이월 카드와 회원 카드 화면이 함께 읽는 이름.
+    var title: String {
+        switch self {
+        case .books: String(localized: "책 무제한")
+        case .quotes: String(localized: "문장 무제한")
+        case .sync: String(localized: "iCloud로 기기 간 서재 · 문장 동기화")
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .books: "books.vertical"
+        case .quotes: "quote.opening"
+        case .sync: "icloud"
+        }
+    }
+}
+
+extension BookmarkShotTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: BookmarkShotFeature.allCases.filter { $0.tier <= self }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.title) })
+    }
+}
