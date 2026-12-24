@@ -33,3 +33,5 @@ Carthage/Build/
 fastlane/report.xml
 fastlane/screenshots/**/*.png
 fastlane/test_output
+__pycache__/
+*.xcresult
