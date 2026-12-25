@@ -49,7 +49,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda una cita para empezar"
+            "value" : "Guarda una frase para empezar"
           }
         },
         "de" : {
@@ -109,7 +109,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna lainaus aloittaaksesi"
+            "value" : "Aloita tallentamalla lainaus"
           }
         },
         "id" : {
@@ -204,7 +204,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld 条句子可重温"
+            "value" : "%lld 个句子可重温"
           }
         },
         "zh-Hant" : {
@@ -255,13 +255,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld cita para releer"
+                  "value" : "%lld frase para releer"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld citas para releer"
+                  "value" : "%lld frases para releer"
                 }
               }
             }
@@ -405,13 +405,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld απόσπασμα για επανάληψη"
+                  "value" : "%lld απόσπασμα για ξαναδιάβασμα"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld αποσπάσματα για επανάληψη"
+                  "value" : "%lld αποσπάσματα για ξαναδιάβασμα"
                 }
               }
             }
@@ -513,13 +513,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld citat att återse"
+                  "value" : "%lld citat att återupptäcka"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld citat att återse"
+                  "value" : "%lld citat att återupptäcka"
                 }
               }
             }
@@ -635,7 +635,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No hay citas guardadas"
+            "value" : "No hay frases guardadas"
           }
         },
         "de" : {
@@ -772,7 +772,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "摘錄句子後，\n每天都能在這裡遇見"
+            "value" : "摘錄句子後，\n每天都能在這裡重溫"
           }
         },
         "ja" : {
@@ -790,7 +790,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda una cita y la verás\naquí cada día"
+            "value" : "Guarda una frase y la verás\naquí cada día"
           }
         },
         "de" : {
@@ -820,7 +820,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เก็บประโยคไว้ แล้วจะได้พบกัน\nที่นี่ทุกวัน"
+            "value" : "เก็บประโยคไว้ แล้วกลับมาอ่าน\nได้ที่นี่ทุกวัน"
           }
         },
         "vi" : {
@@ -832,7 +832,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uložte si citát a každý den\nse tu s ním potkáte"
+            "value" : "Uložte si citát a každý den\nse vám tu připomene."
           }
         },
         "da" : {
@@ -856,13 +856,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Simpan kutipan, dan kamu akan\nbertemu dengannya di sini tiap hari"
+            "value" : "Simpan kutipan untuk\nmelihatnya di sini setiap hari"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lagre et sitat, så møter du det\nher hver dag"
+            "value" : "Lagre sitater, så får du se ett\nher hver dag"
           }
         },
         "nl" : {
@@ -874,13 +874,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisz cytat, a codziennie spotkasz\ngo tutaj"
+            "value" : "Zapisuj cytaty, a codziennie zobaczysz\ntu jeden z nich."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spara ett citat, så möter du det\nhär varje dag"
+            "value" : "Spara citat, så visas ett\nhär varje dag"
           }
         },
         "tr" : {
@@ -945,7 +945,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cita del día"
+            "value" : "Frase del día"
           }
         },
         "de" : {
@@ -1064,13 +1064,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See one of your saved quotes each day. If you have favorites, it picks from those."
+            "value" : "See one of your saved quotes each day. If you have favourites, it picks from those."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See one of your saved quotes each day. If you have favorites, it picks from those."
+            "value" : "See one of your saved quotes each day. If you have favourites, it picks from those."
           }
         },
         "zh-Hans" : {
@@ -1100,7 +1100,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una de tus citas guardadas cada día. Si tienes favoritas, se elige entre ellas."
+            "value" : "Una de tus frases guardadas cada día. Si tienes favoritas, se elige entre ellas."
           }
         },
         "de" : {
@@ -1130,13 +1130,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "พบกับประโยคที่คุณเก็บไว้วันละหนึ่งประโยค ถ้ามีรายการโปรด จะสุ่มจากในนั้น"
+            "value" : "พบกับประโยคที่คุณเก็บไว้วันละหนึ่งประโยค ถ้ามีรายการโปรด จะเลือกจากในนั้น"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mỗi ngày gặp lại một câu bạn đã lưu. Nếu có câu yêu thích, widget sẽ chọn trong số đó."
+            "value" : "Mỗi ngày gặp lại một câu bạn đã lưu. Nếu có câu yêu thích, tiện ích sẽ chọn trong số đó."
           }
         },
         "cs" : {
@@ -1315,7 +1315,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saatavilla Prossa"
+            "value" : "Kuuluu Prohon"
           }
         },
         "id" : {
@@ -1463,7 +1463,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αγγίξτε για περισσότερα"
+            "value" : "Πάτα για περισσότερα"
           }
         },
         "fi" : {
@@ -1505,7 +1505,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Daha fazlası için dokunun"
+            "value" : "Daha fazlası için dokun"
           }
         },
         "ar" : {
@@ -1563,7 +1563,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El widget Cita del día\nestá en Pro"
+            "value" : "El widget Frase del día\nestá en Pro"
           }
         },
         "de" : {
@@ -1659,7 +1659,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Günün Alıntısı widget'ı\nPro ile gelir"
+            "value" : "Günün Alıntısı araç takımı\nPro ile gelir"
           }
         },
         "ar" : {

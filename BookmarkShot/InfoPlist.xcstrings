@@ -244,7 +244,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoaparát slouží k focení obálek a stránek knih, ze kterých se přebírají věty."
+            "value" : "Fotoaparát slouží k focení obálek a stránek knih, aby se z nich daly získat věty."
           }
         },
         "da" : {
@@ -280,13 +280,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De camera wordt gebruikt om boekkaften en pagina’s te fotograferen, zodat zinnen kunnen worden opgehaald."
+            "value" : "De camera wordt gebruikt om boekkaften en pagina’s te fotograferen, zodat de zinnen kunnen worden herkend."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aparat służy do fotografowania okładek i stron książek, aby można było pobrać z nich zdania."
+            "value" : "Aparat służy do fotografowania okładek i stron książek, aby można było wyodrębnić z nich zdania."
           }
         },
         "sv" : {
@@ -398,7 +398,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přístup k fotkám slouží k přebírání vět z už pořízených snímků knih."
+            "value" : "Přístup k fotkám slouží k získání vět z už pořízených snímků knih."
           }
         },
         "da" : {
@@ -434,13 +434,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toegang tot je foto’s wordt gebruikt om zinnen op te halen uit boekfoto’s die je al hebt gemaakt."
+            "value" : "Toegang tot je foto’s wordt gebruikt om zinnen te herkennen in boekfoto’s die je al hebt gemaakt."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dostęp do zdjęć służy do pobierania zdań z już zrobionych zdjęć książek."
+            "value" : "Dostęp do zdjęć służy do wyodrębniania zdań z już zrobionych zdjęć książek."
           }
         },
         "sv" : {
@@ -458,7 +458,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يصل التطبيق إلى الصور لتستخرج النص من صور الكتب التي التقطتها من قبل."
+            "value" : "يصل التطبيق إلى الصور لاستخراج النص من صور الكتب التي التقطتها من قبل."
           }
         }
       }
