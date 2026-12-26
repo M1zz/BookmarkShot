@@ -302,6 +302,7 @@ struct BookmarkShotShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: ScanPageIntent(),
             phrases: [
+                "Scan a book page with \(.applicationName)",
                 "Scan \(\.$book) with \(.applicationName)",
                 "Scan a page with \(.applicationName)",
                 "Underline a page with \(.applicationName)"
@@ -312,6 +313,7 @@ struct BookmarkShotShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: TodayQuoteIntent(),
             phrases: [
+                "What’s today’s quote in \(.applicationName)",
                 "Read me a quote from \(.applicationName)",
                 "\(.applicationName) quote of the day"
             ],
@@ -321,6 +323,7 @@ struct BookmarkShotShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: FindQuotesIntent(),
             phrases: [
+                "Look up a quote in \(.applicationName)",
                 "Find a quote in \(.applicationName)",
                 "Search \(.applicationName)"
             ],
@@ -330,6 +333,7 @@ struct BookmarkShotShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: BookQuotesIntent(),
             phrases: [
+                "Show me quotes from one of my books in \(.applicationName)",
                 "Show quotes from \(\.$book) in \(.applicationName)",
                 "What did I underline in \(\.$book) with \(.applicationName)",
                 "Show quotes from a book in \(.applicationName)"
