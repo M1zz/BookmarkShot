@@ -1,5 +1,107 @@
 # 릴리즈 노트
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+무료 한도에 닿아도 계속 쓰는 방법을 알려 드려요
+
+### App Store (en)
+
+At the free limit? See how to keep going
+
+### App Store (en-GB)
+
+At the free limit? See how to keep going
+
+### App Store (zh-Hans)
+
+达到免费上限时，会告诉你如何继续使用
+
+### App Store (zh-Hant)
+
+達到免費上限時，會告訴你如何繼續使用
+
+### App Store (ja)
+
+無料の上限でも使い続ける方法を案内します
+
+### App Store (Russian)
+
+На лимите подскажем, как продолжить
+
+### App Store (Spanish)
+
+En el límite gratis, mira cómo seguir
+
+### App Store (German)
+
+Am Gratis-Limit: so geht es weiter
+
+### App Store (French)
+
+Limite gratuite : comment continuer
+
+### App Store (Italian)
+
+Limite gratuito: ecco come continuare
+
+### App Store (pt-BR)
+
+No limite grátis, veja como continuar
+
+### App Store (Thai)
+
+เมื่อถึงขีดจำกัดฟรี เราบอกวิธีใช้ต่อ
+
+### App Store (Vietnamese)
+
+Hết lượt miễn phí? Có gợi ý dùng tiếp
+
+### App Store (Czech)
+
+Na bezplatném limitu poradíme, jak dál
+
+### App Store (Danish)
+
+Ved gratisgrænsen viser vi vejen videre
+
+### App Store (Greek)
+
+Στο δωρεάν όριο: πώς συνεχίζεις
+
+### App Store (Finnish)
+
+Ilmaisrajalla kerromme, miten jatkaa
+
+### App Store (Indonesian)
+
+Di batas gratis, ada cara untuk lanjut
+
+### App Store (Norwegian Bokmål)
+
+Ved gratisgrensen viser vi veien videre
+
+### App Store (Dutch)
+
+Gratis limiet bereikt? Zo ga je verder
+
+### App Store (Polish)
+
+Limit osiągnięty? Podpowiemy, co dalej
+
+### App Store (Swedish)
+
+Vid gratisgränsen visar vi vägen vidare
+
+### App Store (Turkish)
+
+Ücretsiz sınırda nasıl devam edilir
+
+### App Store (Arabic)
+
+عند الحد المجاني نرشدك إلى المتابعة
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
