@@ -93,16 +93,20 @@ struct PaywallView: View {
 
     /// 막힌 자리에서 들어왔을 때 첫 줄. 무엇이 막혔고, 하던 것은 어떻게 되는지.
     private func reason(_ feature: BookmarkShotFeature) -> some View {
-        let (title, note): (String, String) = switch feature {
+        // freeWay: 돈을 내지 않고 계속 쓰는 길. 한도는 지금 가진 개수로 세므로 하나를 지우면 자리가 난다.
+        let (title, note, freeWay): (String, String, String?) = switch feature {
         case .books:
             (String(localized: "책 \(BookmarkShotEntitlement.freeBooks)권을 다 채웠어요"),
-             String(localized: "Plus부터 책을 마음껏 꽂을 수 있어요. 지금 적은 책 정보는 그대로 남아 있어요."))
+             String(localized: "Plus부터 책을 마음껏 꽂을 수 있어요. 지금 적은 책 정보는 그대로 남아 있어요."),
+             String(localized: "Plus 없이 쓰려면 서재에서 책 한 권을 지운 뒤 다시 꽂으면 돼요."))
         case .quotes:
             (String(localized: "문장 \(BookmarkShotEntitlement.freeQuotes)개를 다 채웠어요"),
-             String(localized: "방금 그은 문장은 그대로 남아 있어요. Plus를 열면 바로 저장돼요."))
+             String(localized: "방금 그은 문장은 그대로 남아 있어요. Plus를 열면 바로 저장돼요."),
+             String(localized: "Plus 없이 쓰려면 모아 둔 문장 하나를 지운 뒤 다시 그으면 돼요."))
         case .sync:
             (String(localized: "iCloud 동기화는 Pro에서 열려요"),
-             String(localized: "폰을 바꾸거나 아이패드에서 봐도 그어 온 문장이 그대로 따라와요."))
+             String(localized: "폰을 바꾸거나 아이패드에서 봐도 그어 온 문장이 그대로 따라와요."),
+             nil)
         }
         return VStack(alignment: .leading, spacing: 4) {
             Text(title).font(.headline)
@@ -110,6 +114,12 @@ struct PaywallView: View {
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            if let freeWay {
+                Text(freeWay)
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(14)

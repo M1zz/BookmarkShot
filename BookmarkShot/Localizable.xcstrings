@@ -44030,6 +44030,316 @@
           }
         }
       }
+    },
+    "Plus 없이 쓰려면 서재에서 책 한 권을 지운 뒤 다시 꽂으면 돼요." : {
+      "comment" : "Paywall, book limit reached: the free way out. Deleting one book from the library frees a slot",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "للمتابعة دون Plus، احذف كتابًا من مكتبتك ثم أضف هذا الكتاب من جديد."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez Plus můžete pokračovat, když z knihovny smažete jednu knihu a tuhle přidáte znovu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du fortsætte uden Plus, så slet en bog fra biblioteket og tilføj denne igen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Plus geht es weiter, wenn du ein Buch aus deiner Bibliothek löschst und dieses erneut hinzufügst."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Για να συνεχίσεις χωρίς Plus, σβήσε ένα βιβλίο από τη βιβλιοθήκη και πρόσθεσε ξανά αυτό."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To keep going without Plus, delete a book from your library and add this one again."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To keep going without Plus, delete a book from your library and add this one again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para seguir sin Plus, borra un libro de tu biblioteca y vuelve a añadir este."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilman Plusia voit jatkaa poistamalla yhden kirjan hyllystä ja lisäämällä tämän uudelleen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour continuer sans Plus, supprimez un livre de votre bibliothèque puis ajoutez celui-ci à nouveau."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untuk lanjut tanpa Plus, hapus satu buku dari rak lalu tambahkan lagi buku ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per continuare senza Plus, elimina un libro dalla libreria e aggiungi di nuovo questo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plusなしで続けるなら、本棚から1冊削除してからもう一度追加してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus 없이 쓰려면 서재에서 책 한 권을 지운 뒤 다시 꽂으면 돼요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du fortsette uten Plus, sletter du en bok fra biblioteket og legger til denne på nytt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verder zonder Plus? Verwijder een boek uit je bibliotheek en voeg dit boek opnieuw toe."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby korzystać dalej bez Plus, usuń jedną książkę z biblioteki i dodaj tę ponownie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para continuar sem o Plus, apague um livro da estante e adicione este de novo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы продолжить без Plus, удалите одну книгу с полки и добавьте эту снова."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vill du fortsätta utan Plus tar du bort en bok ur biblioteket och lägger till den här igen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ้ายังไม่ใช้ Plus ให้ลบหนังสือหนึ่งเล่มออกจากชั้น แล้วเพิ่มเล่มนี้อีกครั้ง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus olmadan devam etmek için kitaplığından bir kitabı sil ve bunu yeniden ekle."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muốn dùng tiếp mà không cần Plus, hãy xóa một cuốn khỏi tủ sách rồi thêm lại cuốn này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不想升级的话，从书架删掉一本书，再重新添加即可。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不想升級的話，從書架刪掉一本書，再重新加入即可。"
+          }
+        }
+      }
+    },
+    "Plus 없이 쓰려면 모아 둔 문장 하나를 지운 뒤 다시 그으면 돼요." : {
+      "comment" : "Paywall, quote limit reached: the free way out. Deleting one saved quote frees a slot; the user then scans the line again",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "للمتابعة دون Plus، احذف جملة محفوظة ثم ظلّل هذه الجملة من جديد."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez Plus můžete pokračovat, když smažete jednu uloženou větu a tuhle podtrhnete znovu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du fortsætte uden Plus, så slet en gemt sætning og markér denne igen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Plus geht es weiter, wenn du einen gesicherten Satz löschst und diesen erneut markierst."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Για να συνεχίσεις χωρίς Plus, σβήσε μια αποθηκευμένη φράση και υπογράμμισε ξανά αυτήν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To keep going without Plus, delete one saved line and underline this one again."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To keep going without Plus, delete one saved line and underline this one again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para seguir sin Plus, borra una frase guardada y vuelve a subrayar esta."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilman Plusia voit jatkaa poistamalla yhden tallennetun lauseen ja alleviivaamalla tämän uudelleen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour continuer sans Plus, supprimez une phrase enregistrée puis soulignez celle-ci à nouveau."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untuk lanjut tanpa Plus, hapus satu kalimat tersimpan lalu garis bawahi lagi kalimat ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per continuare senza Plus, elimina una frase salvata e sottolinea di nuovo questa."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plusなしで続けるなら、保存した一文を1つ削除してからもう一度線を引いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus 없이 쓰려면 모아 둔 문장 하나를 지운 뒤 다시 그으면 돼요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vil du fortsette uten Plus, sletter du en lagret setning og understreker denne på nytt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verder zonder Plus? Verwijder een bewaarde zin en onderstreep deze opnieuw."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby korzystać dalej bez Plus, usuń jedno zapisane zdanie i podkreśl to ponownie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para continuar sem o Plus, apague um trecho salvo e sublinhe este de novo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы продолжить без Plus, удалите одну сохранённую цитату и подчеркните эту снова."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vill du fortsätta utan Plus tar du bort en sparad mening och stryker under den här igen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ้ายังไม่ใช้ Plus ให้ลบประโยคที่เก็บไว้หนึ่งประโยค แล้วขีดประโยคนี้อีกครั้ง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus olmadan devam etmek için kayıtlı bir cümleyi sil ve bunun altını yeniden çiz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muốn dùng tiếp mà không cần Plus, hãy xóa một câu đã lưu rồi gạch chân lại câu này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不想升级的话，删掉一条已保存的句子，再重新划一次即可。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不想升級的話，刪掉一則已儲存的句子，再重新劃一次即可。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
