@@ -105,6 +105,8 @@ private struct NoteCoverCell: View {
 struct NoteLibraryView: View {
     @Query(sort: \Book.createdAt, order: .reverse) private var books: [Book]
     @State private var showAddBook = false
+    /// 카메라 기법 — 다가가기: 누른 표지가 그대로 책 화면이 된다
+    @Namespace private var camera
     @Environment(\.picksIntoPane) private var picksIntoPane
     @Environment(FoldPick.self) private var foldPick: FoldPick?
 
@@ -138,6 +140,7 @@ struct NoteLibraryView: View {
                                         NoteCoverCell(book: book)
                                     }
                                     .buttonStyle(.plain)
+                                    .leeoPushInSource(id: book.persistentModelID, in: camera)
                                 }
                             }
                         }
@@ -148,6 +151,7 @@ struct NoteLibraryView: View {
             .navigationTitle("서재")
             .navigationDestination(for: Book.self) { book in
                 NoteBookDetailView(book: book)
+                    .leeoPushIn(id: book.persistentModelID, in: camera)
             }
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -245,6 +249,8 @@ struct NoteBookDetailView: View {
             .onDelete(perform: deleteQuotes)
         }
         .listStyle(.plain)
+        // 카메라 기법 — 피사계 심도: 구절 스크랩이 뜬 동안 책 화면이 뒤로 물러난다
+        .leeoDepth(showScanPage)
         .navigationTitle(book.title)
         .inlineNavigationTitle()
         .toolbar {
@@ -539,6 +545,8 @@ struct NoteDailyView: View {
             .padding(.horizontal, 24)
             .padding(.vertical, 28)
             .frame(maxWidth: .infinity)
+            // 카메라 기법 — 옆으로 돌리기: 다음 문장이 옆자리에서 들어온다 (묶음이 바뀌어도 늘 앞으로)
+            .leeoPan(round * 1_000 + index)
         }
         .task(id: quote.persistentModelID) {
             shareImage = QuoteShareRenderer.image(

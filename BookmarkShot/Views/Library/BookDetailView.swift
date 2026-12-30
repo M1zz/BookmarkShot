@@ -77,6 +77,8 @@ struct BookDetailView: View {
             }
         }
         .groupedListStyle()
+        // 카메라 기법 — 피사계 심도: 구절 스크랩이 뜬 동안 책 화면이 뒤로 물러난다
+        .leeoDepth(showScanPage)
         .navigationTitle(book.title)
         .inlineNavigationTitle()
         .toolbar {

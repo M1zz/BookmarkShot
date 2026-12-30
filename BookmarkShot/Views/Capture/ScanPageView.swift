@@ -271,6 +271,8 @@ struct ScanPageView: View {
                     }
                 }
                 .frame(maxHeight: .infinity)
+                // 카메라 기법 — 옆으로 돌리기: 긋기 ↔ 목록이 나란한 옆자리에서 들어온다
+                .leeoPan(pickMode == .swipe ? 0 : 1)
 
                 Divider()
 

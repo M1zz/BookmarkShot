@@ -12,6 +12,8 @@ import LeeoKit
 struct LibraryView: View {
     @Query(sort: \Book.createdAt, order: .reverse) private var books: [Book]
     @State private var showAddBook = false
+    /// 카메라 기법 — 다가가기: 누른 표지가 그대로 책 화면이 된다
+    @Namespace private var camera
     @Environment(\.picksIntoPane) private var picksIntoPane
     /// 펼친 듀오 · 넓은 아이패드에서는 책을 밀어 넣지 않고 오른쪽 판에 세운다 (→ FoldPanes.swift)
     @Environment(FoldPick.self) private var foldPick: FoldPick?
@@ -57,6 +59,7 @@ struct LibraryView: View {
                                             BookCoverCell(book: book)
                                         }
                                         .buttonStyle(.plain)
+                                        .leeoPushInSource(id: book.persistentModelID, in: camera)
                                     }
                                 }
                             }
@@ -69,6 +72,7 @@ struct LibraryView: View {
             .navigationTitle("서재")
             .navigationDestination(for: Book.self) { book in
                 BookDetailView(book: book)
+                    .leeoPushIn(id: book.persistentModelID, in: camera)
             }
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
