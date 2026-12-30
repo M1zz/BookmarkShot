@@ -2846,7 +2846,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles bleibt gut lesbar – auch mit erhöhtem Kontrast oder bei Schwierigkeiten, Farben zu unterscheiden."
+            "value" : "Alles bleibt gut lesbar, auch mit erhöhtem Kontrast oder bei Schwierigkeiten, Farben zu unterscheiden."
           }
         },
         "fr" : {
@@ -8230,7 +8230,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dezente Hinweise auf nützliche Funktionen – genau dann, wenn du sie brauchst."
+            "value" : "Dezente Hinweise auf nützliche Funktionen, genau dann, wenn du sie brauchst."
           }
         },
         "fr" : {
@@ -17128,7 +17128,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сфотографируйте штрихкод на задней обложке (вместо обложки или вместе с ней) — ISBN определится автоматически."
+            "value" : "Сфотографируйте штрихкод на задней обложке (вместо обложки или вместе с ней): ISBN определится автоматически."
           }
         },
         "es" : {
@@ -17438,7 +17438,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сфотографируйте обложку — название и автор определятся сами"
+            "value" : "Сфотографируйте обложку: название и автор определятся сами"
           }
         },
         "es" : {
@@ -17450,7 +17450,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotografiere das Cover – Titel und Autor werden automatisch gelesen"
+            "value" : "Fotografiere das Cover. Titel und Autor werden automatisch gelesen"
           }
         },
         "fr" : {
@@ -17904,7 +17904,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver зачитывает все книги, цитаты и кнопки — и в правильном порядке."
+            "value" : "VoiceOver зачитывает все книги, цитаты и кнопки, и в правильном порядке."
           }
         },
         "es" : {
@@ -17916,7 +17916,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VoiceOver liest jedes Buch, jedes Zitat und jede Taste vor – in der richtigen Reihenfolge."
+            "value" : "VoiceOver liest jedes Buch, jedes Zitat und jede Taste vor, in der richtigen Reihenfolge."
           }
         },
         "fr" : {
@@ -22912,7 +22912,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На новом iPhone или на iPad — та же библиотека и те же цитаты. Если выключить, всё на этом устройстве останется."
+            "value" : "На новом iPhone или на iPad: та же библиотека и те же цитаты. Если выключить, всё на этом устройстве останется."
           }
         },
         "es" : {
@@ -24218,7 +24218,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Только что подчёркнутая цитата никуда не делась. Откройте Plus — и она сразу сохранится."
+            "value" : "Только что подчёркнутая цитата никуда не делась. Откройте Plus, и она сразу сохранится."
           }
         },
         "es" : {
@@ -24526,7 +24526,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Новый iPhone или iPad — и все подчёркнутые цитаты уже там."
+            "value" : "Новый iPhone или iPad, и все подчёркнутые цитаты уже там."
           }
         },
         "es" : {
@@ -24574,13 +24574,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nový iPhone nebo iPad — a všechny podtržené citáty jsou s vámi."
+            "value" : "Nový iPhone nebo iPad, a všechny podtržené citáty jsou s vámi."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ny iPhone eller din iPad – alle de sætninger, du har markeret, følger med."
+            "value" : "Ny iPhone eller din iPad, alle de sætninger, du har markeret, følger med."
           }
         },
         "el" : {
@@ -24592,7 +24592,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uusi iPhone tai iPad – kaikki alleviivaamasi lauseet tulevat mukana."
+            "value" : "Uusi iPhone tai iPad, kaikki alleviivaamasi lauseet tulevat mukana."
           }
         },
         "id" : {
@@ -24604,7 +24604,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ny iPhone eller iPaden din – alle setningene du har understreket, blir med."
+            "value" : "Ny iPhone eller iPaden din, alle setningene du har understreket, blir med."
           }
         },
         "nl" : {
@@ -24622,7 +24622,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ny iPhone eller din iPad – alla meningar du har strukit under följer med."
+            "value" : "Ny iPhone eller din iPad, alla meningar du har strukit under följer med."
           }
         },
         "tr" : {
@@ -26686,7 +26686,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подчёркивайте и сохраняйте с одного фото — до %1$lld книг и %2$lld цитат"
+            "value" : "Подчёркивайте и сохраняйте с одного фото: до %1$lld книг и %2$lld цитат"
           }
         },
         "es" : {
@@ -26698,7 +26698,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit einem Foto markieren und sammeln – bis zu %1$lld Bücher und %2$lld Zitate"
+            "value" : "Mit einem Foto markieren und sammeln, bis zu %1$lld Bücher und %2$lld Zitate"
           }
         },
         "fr" : {
@@ -26734,13 +26734,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podtrhávejte a ukládejte z jediné fotky – až %1$lld knih a %2$lld citátů"
+            "value" : "Podtrhávejte a ukládejte z jediné fotky, až %1$lld knih a %2$lld citátů"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Marker og gem fra ét enkelt foto – op til %1$lld bøger og %2$lld citater"
+            "value" : "Marker og gem fra ét enkelt foto, op til %1$lld bøger og %2$lld citater"
           }
         },
         "el" : {
@@ -26752,7 +26752,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alleviivaa ja tallenna yhdestä kuvasta – enintään %1$lld kirjaa ja %2$lld lainausta"
+            "value" : "Alleviivaa ja tallenna yhdestä kuvasta, enintään %1$lld kirjaa ja %2$lld lainausta"
           }
         },
         "id" : {
@@ -26764,7 +26764,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Understrek og lagre fra ett enkelt bilde – opptil %1$lld bøker og %2$lld sitater"
+            "value" : "Understrek og lagre fra ett enkelt bilde, opptil %1$lld bøker og %2$lld sitater"
           }
         },
         "nl" : {
@@ -26776,13 +26776,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podkreślaj i zapisuj z jednego zdjęcia — do %1$lld książek i %2$lld cytatów"
+            "value" : "Podkreślaj i zapisuj z jednego zdjęcia, do %1$lld książek i %2$lld cytatów"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stryk under och spara från ett enda foto – upp till %1$lld böcker och %2$lld citat"
+            "value" : "Stryk under och spara från ett enda foto, upp till %1$lld böcker och %2$lld citat"
           }
         },
         "tr" : {
@@ -27303,7 +27303,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего аккаунта Apple. При первом оформлении годовой подписки первый год может стоить дешевле, затем она продлевается по обычной цене. Управлять подпиской и отменить её можно в настройках аккаунта App Store. «Навсегда» — это разовая покупка, а не подписка."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего аккаунта Apple. При первом оформлении годовой подписки первый год может стоить дешевле, затем она продлевается по обычной цене. Управлять подпиской и отменить её можно в настройках аккаунта App Store. «Навсегда» это разовая покупка, а не подписка."
           }
         },
         "es" : {
@@ -31487,7 +31487,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bookmark Shot – Zitate"
+            "value" : "Bookmark Shot · Zitate"
           }
         },
         "fr" : {
@@ -37758,13 +37758,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Jahr %1$@ – gesammelte Zitate: %3$lld, Bücher: %2$lld."
+            "value" : "Dein Jahr %1$@, gesammelte Zitate: %3$lld, Bücher: %2$lld."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre année %1$@ – citations gardées : %3$lld, livres : %2$lld."
+            "value" : "Votre année %1$@, citations gardées : %3$lld, livres : %2$lld."
           }
         },
         "it" : {
@@ -37800,7 +37800,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gemt i %1$@ – bøger: %2$lld, citater: %3$lld."
+            "value" : "Gemt i %1$@, bøger: %2$lld, citater: %3$lld."
           }
         },
         "el" : {
@@ -37812,7 +37812,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallennettu vuonna %1$@ – kirjoja: %2$lld, lainauksia: %3$lld."
+            "value" : "Tallennettu vuonna %1$@, kirjoja: %2$lld, lainauksia: %3$lld."
           }
         },
         "id" : {
@@ -37824,7 +37824,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lagret i %1$@ – bøker: %2$lld, sitater: %3$lld."
+            "value" : "Lagret i %1$@, bøker: %2$lld, sitater: %3$lld."
           }
         },
         "nl" : {
@@ -38165,161 +38165,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "الكتاب الأكثر تظليلًا"
-          }
-        }
-      },
-      "extractionState" : "manual"
-    },
-    "— %@" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "— %@"
           }
         }
       },

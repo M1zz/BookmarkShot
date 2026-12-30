@@ -47,7 +47,7 @@ struct AddBookView: View {
                                             .font(.largeTitle)
                                             .foregroundStyle(.tertiary)
                                         Text("표지를 찍으면 제목·저자를 자동으로 읽어와요")
-                                            .font(.footnote)
+                                            .font(.body)
                                             .foregroundStyle(.secondary)
                                     }
                                 }
@@ -57,7 +57,7 @@ struct AddBookView: View {
                             HStack(spacing: 8) {
                                 ProgressView()
                                 Text("표지를 읽고 있어요…")
-                                    .font(.footnote)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                         } else {
@@ -79,7 +79,7 @@ struct AddBookView: View {
                     if let titleConfidence {
                         Label("제목 인식 신뢰도 \(Int((titleConfidence * 100).rounded()))%",
                               systemImage: "textformat.size")
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                     TextField("저자", text: $author)

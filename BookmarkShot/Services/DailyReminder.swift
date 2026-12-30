@@ -52,7 +52,7 @@ enum DailyReminder {
 
             let content = UNMutableNotificationContent()
             content.title = String(localized: "오늘의 문장")
-            content.body = quote.book.map { "“\(quote.text)”\n— \($0.title)" } ?? "“\(quote.text)”"
+            content.body = quote.book.map { "“\(quote.text)”\n\($0.title)" } ?? "“\(quote.text)”"
             content.sound = .default
             let trigger = UNCalendarNotificationTrigger(
                 dateMatching: calendar.dateComponents([.year, .month, .day, .hour, .minute], from: fire), repeats: false)

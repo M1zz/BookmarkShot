@@ -83,7 +83,7 @@ struct OnboardingView: View {
                 .buttonStyle(.brandPrimary)
 
                 Button("나중에") { onFinish(.later) }
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .padding(.vertical, 4)
             } else {
                 Button("다음") {
@@ -112,7 +112,7 @@ private struct StepHeader: View {
                 .accessibilityAddTraits(.isHeader)
             if let detail {
                 Text(detail)
-                    .font(.callout)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -191,7 +191,7 @@ private struct SavedStep: View {
                         Spacer()
                         Text(verbatim: String(localized: "p.\(SamplePage.pageNumber)",
                                               comment: "Page number label under a quote, e.g. p.12"))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }

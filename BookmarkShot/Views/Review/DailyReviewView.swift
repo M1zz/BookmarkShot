@@ -117,18 +117,18 @@ struct DailyReviewView: View {
                     VStack(spacing: 4) {
                         if let book = quote.book {
                             Text(book.title)
-                                .font(.subheadline.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .naturalDirection(of: book.title)
                             if !book.author.isEmpty {
                                 Text(book.author)
-                                    .font(.caption)
+                                    .font(.body)
                                     .naturalDirection(of: book.author)
                                     .foregroundStyle(.secondary)
                             }
                         }
                         if let pageLabel = quote.pageLabel {
                             Text(pageLabel)
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.tertiary)
                         }
                     }
@@ -187,10 +187,10 @@ struct DailyReviewView: View {
                 if !quote.note.isEmpty {
                     VStack(alignment: .leading, spacing: 6) {
                         Label("그때 남긴 메모", systemImage: "pencil.line")
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(.secondary)
                         Text(quote.note)
-                            .font(.subheadline)
+                            .font(.body)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .naturalDirection(of: quote.note)
                     }
@@ -217,7 +217,7 @@ struct DailyReviewView: View {
     private func shareText(for quote: Quote) -> String {
         var text = "“\(quote.text)”"
         if let book = quote.book {
-            text += "\n— \(book.title)"
+            text += "\n\(book.title)"
             if let pageLabel = quote.pageLabel { text += " (\(pageLabel))" }
         }
         return text

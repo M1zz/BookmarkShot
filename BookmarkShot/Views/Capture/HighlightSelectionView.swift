@@ -264,7 +264,7 @@ struct HighlightSelectionView: View {
                 Label("페이지 전체", systemImage: "doc.plaintext")
             }
         }
-        .font(.footnote)
+        .font(.body)
         .padding(.horizontal)
     }
 

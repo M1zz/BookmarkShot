@@ -63,7 +63,7 @@ struct YearInQuotesView: View {
                                         Text(quote.text).lineLimit(3).foregroundStyle(.primary)
                                             .naturalDirection(of: quote.text)
                                         if let title = quote.book?.title {
-                                            Text(title).font(.footnote).foregroundStyle(.secondary)
+                                            Text(title).font(.body).foregroundStyle(.secondary)
                                                 .naturalDirection(of: title)
                                         }
                                     }
@@ -155,7 +155,7 @@ struct YearCard: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .naturalDirection(of: chosen.text)
                 if let title = chosen.book?.title {
-                    Text("— \(title)").font(.system(size: 14)).foregroundStyle(.secondary)
+                    Text(verbatim: title).font(.system(size: 14)).foregroundStyle(.secondary)
                         .naturalDirection(of: title)
                 }
             }

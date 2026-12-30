@@ -151,22 +151,17 @@ struct BookmarkShotWidgetEntryView: View {
         Group {
             if let quote = entry.quote {
                 VStack(alignment: .leading, spacing: 2) {
+                    // 글자가 본문 크기라 칸에는 세 줄이 전부다. 문장을 앞세우고 책 이름은 뺀다.
                     Text(quote.text)
-                        .font(.caption2)
+                        .font(.body)
                         .fontWeight(.medium)
                         .lineLimit(3)
                         .naturalDirection(of: quote.text)
-                    if !quote.bookTitle.isEmpty {
-                        Text("— \(quote.bookTitle)")
-                            .font(.caption2)
-                            .foregroundStyle(.secondary)
-                            .lineLimit(1)
-                    }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             } else {
                 Label("문장을 스크랩해보세요", systemImage: "book.closed")
-                    .font(.caption2)
+                    .font(.body)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
             }
         }
@@ -174,29 +169,31 @@ struct BookmarkShotWidgetEntryView: View {
 
     private func quoteBody(_ quote: SharedQuote) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Image(systemName: "quote.opening")
-                .font(.caption)
-                .foregroundStyle(.orange)
+            // 작은 칸은 본문 크기 문장이 네 줄 들어가도록 따옴표 그림을 뺀다.
+            if family != .systemSmall {
+                Image(systemName: "quote.opening")
+                    .font(.caption)
+                    .foregroundStyle(.orange)
+            }
 
             Text(quote.text)
-                .font(family == .systemSmall ? .caption : .callout)
+                .font(.body)
                 .fontWeight(.medium)
                 .foregroundStyle(.primary)
-                .lineLimit(family == .systemSmall ? 5 : (family == .systemLarge ? 10 : 4))
-                .minimumScaleFactor(0.7)
+                .lineLimit(family == .systemSmall ? 4 : (family == .systemLarge ? 10 : 3))
                 .naturalDirection(of: quote.text)
 
             Spacer(minLength: 0)
 
             if !quote.bookTitle.isEmpty {
                 HStack(spacing: 4) {
-                    Text("— \(quote.bookTitle)")
+                    Text(verbatim: quote.bookTitle)
                         .lineLimit(1)
                     if let page = quote.pageLabel {
                         Text(page).foregroundStyle(.tertiary)
                     }
                 }
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
             }
         }
@@ -209,7 +206,7 @@ struct BookmarkShotWidgetEntryView: View {
                 .font(.title2)
                 .foregroundStyle(.orange.opacity(0.7))
             Text("문장을 스크랩하면\n여기서 매일 만나요")
-                .font(.caption)
+                .font(.body)
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
         }

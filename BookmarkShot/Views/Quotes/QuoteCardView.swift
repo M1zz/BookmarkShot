@@ -18,7 +18,7 @@ struct QuoteCardView: View {
                     .foregroundStyle(.tint)
                     .accessibilityHidden(true)
                 Text(quote.text)
-                    .font(.subheadline)
+                    .font(.body)
                     .lineLimit(3)
                     .naturalDirection(of: quote.text)
             }
@@ -39,7 +39,7 @@ struct QuoteCardView: View {
                 }
                 Text(quote.createdAt, format: .dateTime.month().day())
             }
-            .font(.caption2)
+            .font(.body)
             .foregroundStyle(.secondary)
         }
         .padding(.vertical, 4)

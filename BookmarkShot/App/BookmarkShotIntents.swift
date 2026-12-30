@@ -70,7 +70,7 @@ struct QuoteEntity: AppEntity {
     }
 
     /// 다른 앱으로 넘길 때의 글: "문장 — 책 이름" (Quote.citation 과 같은 꼴)
-    var citation: String { bookTitle.isEmpty ? text : "\(text) — \(bookTitle)" }
+    var citation: String { bookTitle.isEmpty ? text : "\(text) (\(bookTitle))" }
 
     init(_ quote: Quote) {
         id = quote.persistentModelID.intentID
@@ -144,7 +144,7 @@ struct BookEntity: AppEntity {
 
 extension BookEntity: Transferable {
     static var transferRepresentation: some TransferRepresentation {
-        ProxyRepresentation(exporting: { $0.author.isEmpty ? $0.title : "\($0.title) — \($0.author)" })
+        ProxyRepresentation(exporting: { $0.author.isEmpty ? $0.title : "\($0.title) · \($0.author)" })
     }
 }
 
