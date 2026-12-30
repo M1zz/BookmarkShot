@@ -36,18 +36,18 @@ struct BookDetailView: View {
                             .naturalDirection(of: book.title)
                         if !book.author.isEmpty {
                             Text(book.author)
-                                .font(.subheadline)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                                 .naturalDirection(of: book.author)
                         }
                         if let isbn = book.isbn {
                             Text("ISBN \(isbn)")
-                                .font(.caption2)
+                                .font(.body)
                                 .foregroundStyle(.tertiary)
                         }
                         Text("스크랩 \(book.quoteCount)개")
                             .leeoRolling(book.quoteCount)
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .padding(.top, 2)
                     }

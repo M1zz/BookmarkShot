@@ -61,7 +61,7 @@ struct QuoteDetailView: View {
                     .overlay(alignment: .topLeading) {
                         if quote.note.isEmpty {
                             Text("이 문장이 좋았던 이유를 남겨보세요")
-                                .font(.footnote)
+                                .font(.body)
                                 .foregroundStyle(.tertiary)
                                 .padding(.top, 8)
                                 .allowsHitTesting(false)
@@ -174,7 +174,7 @@ struct QuoteDetailView: View {
     private var shareText: String {
         var parts = ["“\(quote.text)”"]
         if let book = quote.book {
-            var source = "— \(book.title)"
+            var source = book.title
             if !book.author.isEmpty { source += ", \(book.author)" }
             if let pageLabel = quote.pageLabel { source += " (\(pageLabel))" }
             parts.append(source)

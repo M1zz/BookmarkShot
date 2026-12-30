@@ -434,7 +434,7 @@ Bookmark Shot: цитаты из книг
 
 ### 설명
 
-Строки, которые вы подчёркивали в бумажных книгах, теперь можно сохранить навсегда — хватит одного снимка.
+Строки, которые вы подчёркивали в бумажных книгах, теперь можно сохранить навсегда: хватит одного снимка.
 Сфотографируйте страницу и проведите пальцем по понравившемуся предложению: в текст превратится только оно.
 
 Добавьте книгу по фото обложки
@@ -465,7 +465,7 @@ Bookmark Shot: цитаты из книг
 Выберите подписку на неделю, месяц или год либо разовую покупку навсегда. Рекламы нет.
 
 Подписки
-Bookmark Shot Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
+Bookmark Shot Plus и Pro это подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/BookmarkShot/ru/privacy.html
 
@@ -568,7 +568,7 @@ Ein Satz hat dich berührt? Fotografiere die Seite und streich mit dem Finger da
 
 ### 설명
 
-Bewahre die Sätze, die du in einem gedruckten Buch unterstreichen würdest – mit nur einem Foto.
+Bewahre die Sätze, die du in einem gedruckten Buch unterstreichen würdest, mit nur einem Foto.
 Fotografiere eine Seite und streich mit dem Finger über den Satz, der dir gefällt. Nur dieser Satz wird zu Text.
 
 Buch hinzufügen mit einem Foto vom Cover
@@ -585,7 +585,7 @@ Deine Bücher stehen in einem Regal aus Covern, deine gespeicherten Zitate finde
 Suche nach Satz, Notiz oder Buchtitel und markiere Lieblingszitate mit einem Herz.
 
 Zitat des Tages
-Jeden Tag kehrt eines deiner gespeicherten Zitate zu dir zurück – zusammen mit der Notiz, die du damals dazu geschrieben hast.
+Jeden Tag kehrt eines deiner gespeicherten Zitate zu dir zurück, zusammen mit der Notiz, die du damals dazu geschrieben hast.
 Mit einem Widget auf dem Home-Bildschirm oder dem Sperrbildschirm hast du es immer im Blick.
 Mach aus einem Zitat eine Karte im Papierlook und teile sie sofort.
 

@@ -192,7 +192,7 @@ struct ScanPageView: View {
 
                 if alreadyImported > 0 {
                     Text("이미 꺼낸 사진 \(alreadyImported)장은 건너뛰었어요.")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -216,7 +216,7 @@ struct ScanPageView: View {
         if let rawImage {
             VStack(spacing: 0) {
                 Text("페이지 모서리에 네 점을 맞춰주세요")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .padding(.top, 6)
 
@@ -254,7 +254,7 @@ struct ScanPageView: View {
 
                 if pickMode == .swipe, highlightHintShownCount < highlightHintMaxShows {
                     Text("문장 위를 손가락으로 스윽 · 두 손가락으로 확대해 밑줄")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .padding(.top, 6)
                         .transition(.opacity)
@@ -277,12 +277,12 @@ struct ScanPageView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     HStack {
                         Label("추출된 문장", systemImage: "quote.opening")
-                            .font(.footnote.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(.secondary)
                         Spacer()
                         HStack(spacing: 4) {
                             Text("페이지")
-                                .font(.footnote)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                             TextField("자동", text: $pageNumberText)
                                 .numberPadKeyboard()
@@ -299,7 +299,7 @@ struct ScanPageView: View {
                         .overlay(alignment: .center) {
                             if extractedText.isEmpty {
                                 Text("아직 선택된 문장이 없어요")
-                                    .font(.footnote)
+                                    .font(.body)
                                     .foregroundStyle(.tertiary)
                                     .allowsHitTesting(false)
                             }

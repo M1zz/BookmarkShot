@@ -134,7 +134,7 @@ struct PhotoSourceButtons: View {
         VStack(spacing: 12) {
             if !title.isEmpty {
                 Text(title)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
 

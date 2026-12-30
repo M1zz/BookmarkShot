@@ -75,7 +75,7 @@ struct QuoteExport: Transferable {
             var source = [row.book, row.author].filter { !$0.isEmpty }.joined(separator: ", ")
             if let page = row.pageLabel { source += source.isEmpty ? page : " · \(page)" }
             var block = "“\(row.text)”"
-            if !source.isEmpty { block += "\n— \(source)" }
+            if !source.isEmpty { block += "\n\(source)" }
             if !row.note.isEmpty { block += "\n\(row.note)" }
             return block
         }

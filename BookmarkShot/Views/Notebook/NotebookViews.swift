@@ -85,12 +85,12 @@ private struct NoteCoverCell: View {
             .clipShape(RoundedRectangle(cornerRadius: 6))
 
             Text(book.title)
-                .font(.caption.weight(.medium))
+                .font(.body.weight(.medium))
                 .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
                 .naturalDirection(of: book.title)
             Text(book.quoteCount, format: .number)
                 .leeoRolling(book.quoteCount)
-                .font(.caption2.monospacedDigit())
+                .font(.body.monospacedDigit())
                 .foregroundStyle(.secondary)
         }
         .frame(width: 110, alignment: .leading)
@@ -212,7 +212,7 @@ struct NoteBookDetailView: View {
                         .naturalDirection(of: book.title)
                     if !book.author.isEmpty {
                         Text(book.author)
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .naturalDirection(of: book.author)
                     }
@@ -407,7 +407,7 @@ private struct TodayLine: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("오늘의 문장")
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .padding(.horizontal, 4)
                 .padding(.vertical, 1)
                 .background(Color.marker.opacity(0.45))
@@ -418,7 +418,7 @@ private struct TodayLine: View {
                 .naturalDirection(of: quote.text)
             if !source.isEmpty {
                 Text(source)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .naturalDirection(of: source)
             }
@@ -510,14 +510,14 @@ struct NoteDailyView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     if let book = quote.book {
                         Text(book.title)
-                            .font(.subheadline.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .naturalDirection(of: book.title)
                     }
                     let byline = [quote.book?.author, quote.pageLabel]
                         .compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · ")
                     if !byline.isEmpty {
                         Text(byline)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -526,7 +526,7 @@ struct NoteDailyView: View {
                     Divider()
                     VStack(alignment: .leading, spacing: 6) {
                         Text("그때 남긴 메모")
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                         Text(quote.note)
                             .font(.body)

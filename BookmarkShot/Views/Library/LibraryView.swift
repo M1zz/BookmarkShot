@@ -127,7 +127,7 @@ struct BookCoverCell: View {
             .shadow(color: .black.opacity(0.15), radius: 4, y: 2)
 
             Text(book.title)
-                .font(.caption.weight(.medium))
+                .font(.body.weight(.medium))
                 .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
                 .naturalDirection(of: book.title)
             HStack(spacing: 4) {
@@ -136,7 +136,7 @@ struct BookCoverCell: View {
                 Text("\(book.quoteCount)")
                     .leeoRolling(book.quoteCount)
             }
-            .font(.caption2)
+            .font(.body)
             .foregroundStyle(.secondary)
         }
         .frame(width: 110, alignment: .leading)
