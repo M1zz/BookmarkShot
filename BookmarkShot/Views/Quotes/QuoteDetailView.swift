@@ -7,6 +7,7 @@
 
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct QuoteDetailView: View {
     @Bindable var quote: Quote
@@ -16,6 +17,8 @@ struct QuoteDetailView: View {
 
     @State private var showOriginalImage = false
     @State private var shareImage: PlatformImage?
+    /// 즐겨찾기를 켠 횟수 — 켤 때마다 하트가 터진다
+    @State private var favoriteBursts = 0
 
     private var pageBinding: Binding<String> {
         Binding(
@@ -141,7 +144,11 @@ struct QuoteDetailView: View {
                 pageLabel: quote.pageLabel
             )
         }
-        .onChange(of: quote.isFavorite) { try? modelContext.save() }
+        .onChange(of: quote.isFavorite) { _, isOn in
+            try? modelContext.save()
+            if isOn { favoriteBursts += 1 }
+        }
+        .leeoBurst(trigger: favoriteBursts)
         .onChange(of: quote.tags) { try? modelContext.save() }
         .onDisappear {
             try? modelContext.save()

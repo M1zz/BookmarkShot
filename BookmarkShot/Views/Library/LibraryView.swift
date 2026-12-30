@@ -37,6 +37,7 @@ struct LibraryView: View {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 16) {
                             Text("지금까지 \(books.count)권을 모았어요")
+                                .leeoRolling(books.count)
                                 .font(.headline)
                                 .foregroundStyle(.secondary)
                                 .padding(.horizontal)
@@ -133,6 +134,7 @@ struct BookCoverCell: View {
                 Image(systemName: "quote.opening")
                     .imageScale(.small)
                 Text("\(book.quoteCount)")
+                    .leeoRolling(book.quoteCount)
             }
             .font(.caption2)
             .foregroundStyle(.secondary)

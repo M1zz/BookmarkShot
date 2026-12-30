@@ -78,8 +78,10 @@ struct ScanPageView: View {
                     processingStep
                 case .highlight:
                     highlightStep
+                        .transition(.leeoBlur)
                 }
             }
+            .animation(.easeOut(duration: 0.4), value: step == .highlight)
             .navigationTitle(isBatch && step != .pickPhoto
                              ? String(localized: "사진 \(queuePosition)/\(queueTotal)")
                              : String(localized: "구절 스크랩"))
@@ -227,8 +229,9 @@ struct ScanPageView: View {
 
     private var processingStep: some View {
         VStack(spacing: 16) {
-            ProgressView()
-                .controlSize(.large)
+            LeeoSkeletonRows(count: 3)
+                .frame(maxWidth: 320)
+                .padding(.horizontal, Theme.screenPadding)
             Text("글자를 읽고 있어요…")
                 .foregroundStyle(.secondary)
         }

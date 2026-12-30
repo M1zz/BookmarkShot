@@ -89,6 +89,7 @@ private struct NoteCoverCell: View {
                 .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
                 .naturalDirection(of: book.title)
             Text(book.quoteCount, format: .number)
+                .leeoRolling(book.quoteCount)
                 .font(.caption2.monospacedDigit())
                 .foregroundStyle(.secondary)
         }

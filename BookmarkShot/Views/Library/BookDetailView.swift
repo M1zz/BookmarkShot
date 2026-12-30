@@ -46,6 +46,7 @@ struct BookDetailView: View {
                                 .foregroundStyle(.tertiary)
                         }
                         Text("스크랩 \(book.quoteCount)개")
+                            .leeoRolling(book.quoteCount)
                             .font(.caption)
                             .foregroundStyle(.secondary)
                             .padding(.top, 2)
