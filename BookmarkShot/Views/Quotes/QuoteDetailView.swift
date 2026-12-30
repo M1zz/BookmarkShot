@@ -110,6 +110,8 @@ struct QuoteDetailView: View {
                 }
             }
         }
+        // 카메라 기법 — 피사계 심도: 원본 사진이 뜬 동안 스크랩 화면이 뒤로 물러난다
+        .leeoDepth(showOriginalImage)
         .navigationTitle("스크랩")
         .inlineNavigationTitle()
         .sheet(isPresented: $showOriginalImage) {

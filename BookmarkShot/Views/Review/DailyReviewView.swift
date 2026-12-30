@@ -140,6 +140,8 @@ struct DailyReviewView: View {
                         .fill(Color.secondaryBackground)
                 )
                 .padding(.horizontal)
+                // 카메라 기법 — 옆으로 돌리기: 다음 문장이 옆자리에서 들어온다 (묶음이 바뀌어도 늘 앞으로)
+                .leeoPan(round * 1_000 + index)
 
                 // 큰 글자에서는 두 버튼을 위아래로 쌓아 글자가 잘리지 않게 한다
                 let buttons = dynamicTypeSize.isAccessibilitySize
