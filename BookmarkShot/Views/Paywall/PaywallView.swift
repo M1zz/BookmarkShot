@@ -115,10 +115,16 @@ struct PaywallView: View {
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
             if let freeWay {
-                Text(freeWay)
-                    .font(.body)
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
+                // 위의 Plus 권유 줄과 같은 회색으로 이어지면 묻힌다. 금을 긋고 본문 색과 아이콘으로 따로 세운다.
+                Divider().padding(.vertical, 6)
+                Label {
+                    Text(freeWay)
+                        .fixedSize(horizontal: false, vertical: true)
+                } icon: {
+                    Image(systemName: "arrow.uturn.backward")
+                        .foregroundStyle(.tint)
+                }
+                .font(.body)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
