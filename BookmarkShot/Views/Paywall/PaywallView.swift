@@ -39,10 +39,13 @@ struct PaywallView: View {
                     ForEach(paidOrder, id: \.self) { tierCard($0) }
                     freeCard
                     PlanComparisonTable()
-                    if let message = purchases.failureMessage, !purchases.products.isEmpty {
-                        Label(message, systemImage: "exclamationmark.triangle")
-                            .foregroundStyle(Color.redPen)
+                    Group {
+                        if let message = purchases.failureMessage, !purchases.products.isEmpty {
+                            Label(message, systemImage: "exclamationmark.triangle")
+                                .foregroundStyle(Color.redPen)
+                        }
                     }
+                    .leeoShake(trigger: purchases.failureMessage, when: purchases.failureMessage != nil)
                     legal
                 }
                 .padding(Theme.screenPadding)

@@ -8,11 +8,14 @@
 
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct TagEditor: View {
     @Bindable var quote: Quote
     @Query private var allQuotes: [Quote]
     @State private var newTag = ""
+    /// 이미 든 모음을 또 적은 횟수 — 그때마다 칸을 흔든다
+    @State private var duplicates = 0
 
     private var knownTags: [String] {
         Array(Set(allQuotes.flatMap(\.tags) + quote.tags)).sorted()
@@ -31,13 +34,15 @@ struct TagEditor: View {
         TextField("새 모음 이름", text: $newTag)
             .submitLabel(.done)
             .onSubmit(addNewTag)
+            .leeoShake(trigger: duplicates)
     }
 
     private func addNewTag() {
         let tag = newTag.trimmingCharacters(in: .whitespacesAndNewlines)
             .trimmingCharacters(in: CharacterSet(charactersIn: "#"))
         newTag = ""
-        guard !tag.isEmpty, !quote.tags.contains(tag) else { return }
+        guard !tag.isEmpty else { return }
+        guard !quote.tags.contains(tag) else { duplicates += 1; return }
         quote.tags.append(tag)
     }
 }

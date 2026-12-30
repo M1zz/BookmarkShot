@@ -8,6 +8,7 @@
 
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct DailyReviewView: View {
     @Query private var quotes: [Quote]
@@ -147,6 +148,7 @@ struct DailyReviewView: View {
                     Button(action: showNext) {
                         Label(String(localized: "다음 문장 \(index % max(picks.count, 1) + 1)/\(max(picks.count, 1))"),
                               systemImage: "arrow.forward")
+                            .leeoRolling(index)
                     }
                     .buttonStyle(.brandSecondary)
 
