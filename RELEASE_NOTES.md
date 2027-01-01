@@ -4,6 +4,8 @@
 
 ### 앱스토어 (한국어)
 
+위젯에서 문장이 더 크게 보여요
+책이 다 차면 무료로 이어 가는 길을 알려 드려요
 작던 글자를 키워 더 읽기 편해졌어요
 
 ### App Store (Arabic)
@@ -12,11 +14,15 @@
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+Quotes are larger in widgets
+Shelf full? See how to continue for free
+Small text is larger and easier to read
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+Quotes are larger in widgets
+Shelf full? See how to continue for free
+Small text is larger and easier to read
 
 ### App Store (zh-Hans)
 
